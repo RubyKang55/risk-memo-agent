@@ -1,0 +1,12 @@
+{
+  "graded": 50,
+  "agreement_3_class_%": 76.0,
+  "cohen_kappa_3_class": 0.561,
+  "agreement_supported_vs_problem_%": 76.0,
+  "cohen_kappa_supported_vs_problem": 0.511,
+  "agreement_by_judge_verdict_%": {
+    "S": "92.9 (n=14)",
+    "P": "69.7 (n=33)",
+    "U": "66.7 (n=3)"
+  }
+}

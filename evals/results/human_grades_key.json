@@ -1,0 +1,302 @@
+{
+ "1": {
+  "judge": "partially_supported",
+  "reason": "The source supports exposure through securities financing, the investment securities portfolio and cash placed with banks, but the visible text never mentions consumer or wholesale lending.",
+  "memo": "JPM v1",
+  "claim": "1. Credit risk. The firm is exposed to credit risk across consumer and wholesale lending, securities financing, its investment securities portfolio and cash placed with banks"
+ },
+ "2": {
+  "judge": "partially_supported",
+  "reason": "The current ratio of 0.79 is supported (84.874B / 107.469B), but 'further decline' implies a prior decline, and the sources contain no prior-period data to establish that.",
+  "memo": "WMT v1",
+  "claim": "A further decline in the current ratio from 0.79"
+ },
+ "3": {
+  "judge": "partially_supported",
+  "reason": "Liabilities at 91.8% of assets (0.918) and strong profitability (net income $57.0B, 31.3% net margin) are supported, but the sources give equity only for FY2025 ($362.4B) with no prior-year figure, so a 'growing equity base' cannot be verified.",
+  "memo": "JPM v1",
+  "claim": "Overall risk: Low - JPM is very profitable and has a growing equity base. The main caveat is that it is a highly leveraged bank, with liabilities at 91.8% of assets"
+ },
+ "4": {
+  "judge": "supported",
+  "reason": "The source says Walmart's strategy includes investments in eCommerce, technology, AI, supply chain automation, acquisitions and more, and that it \"may not adequately or effectively allow us\" to grow or maintain its market position. That matches the claim that the strategy depends on heavy investment that may not pay off.",
+  "memo": "WMT v2",
+  "claim": "Its strategy also depends on heavy investment that may not pay off"
+ },
+ "5": {
+  "judge": "partially_supported",
+  "reason": "The FY2026 free cash flow of $136.1 billion is supported (operating cash flow $145,097M minus capex $9,041M = $136,056M). The sources give only one year of data and no prior-year debt figures, so \"continued debt reduction\" is not supported, and neither is the forward-looking \"sustained\" part.",
+  "memo": "AAPL v2",
+  "claim": "Sustained free cash flow near the FY2026 level of $136.1 billion, alongside continued debt reduction"
+ },
+ "6": {
+  "judge": "supported",
+  "reason": "FY2025 revenue of $62,579M rounds to $62.6B, FY2024 revenue of $63,627M rounds to $63.6B, and the difference is $1,048M, or about $1.05B.",
+  "memo": "PFE v1",
+  "claim": "FY2025 revenue was $62.6 billion, down from $63.6 billion in FY2024. That is a decline of about $1.05 billion"
+ },
+ "7": {
+  "judge": "supported",
+  "reason": "XBRL shows long-term debt of $61.641B (about $61.6B), net income of $7.77B, and free cash flow of $9.1B. The 10-K excerpt states a significant revenue reduction is anticipated from patent or exclusivity expiries in 2026 through 2030. The 'Medium' rating is an opinion.",
+  "memo": "PFE v1",
+  "claim": "Overall risk: Medium. Pfizer is profitable and generates solid free cash flow, but it carries $61.6 billion of long-term debt and expects patent and exclusivity expiries to cut revenue significantly from 2026 through 2030"
+ },
+ "8": {
+  "judge": "partially_supported",
+  "reason": "The sources confirm operating cash flow of $8.537 billion for FY2025, but they give no prior-year figure, so the $4.710 billion comparison and the claimed increase cannot be verified.",
+  "memo": "GE v1",
+  "claim": "Operating cash flow was $8.537 billion, up from $4.710 billion"
+ },
+ "9": {
+  "judge": "partially_supported",
+  "reason": "The 10-K says acquisition-related debt financing 'has in the past and could in the future result in increased leverage and/or a downgrade of our credit ratings', but it does not state that a downgrade actually occurred after the Seagen or Metsera debt. The sources only describe a possible risk, not a confirmed downgrade event.",
+  "memo": "PFE v1",
+  "claim": "A credit rating downgrade follows the acquisition debt"
+ },
+ "10": {
+  "judge": "partially_supported",
+  "reason": "Capex of $26.6B and operating cash flow of $41.6B match the source, and FCF of $14.9B follows from them. The source covers only one fiscal year, so it gives no prior-year figures to show that free cash flow is shrinking or that capex is rising.",
+  "memo": "WMT v1",
+  "claim": "Free cash flow shrinking as capex rises, given capex of $26.6 billion against operating cash flow of $41.6 billion"
+ },
+ "11": {
+  "judge": "partially_supported",
+  "reason": "The sources give cash of $12.392 billion and long-term debt of $20.469 billion for FY2025, but they contain no prior-period figures, so the prior cash of $13.619 billion, prior long-term debt of $19.273 billion, and the stated directions of change are unsupported.",
+  "memo": "GE v1",
+  "claim": "Cash was $12.392 billion, down from $13.619 billion. Long-term debt was $20.469 billion, up from $19.273 billion"
+ },
+ "12": {
+  "judge": "partially_supported",
+  "reason": "The source says tariffs and export controls (including rare earth restrictions) 'have been and may continue to be disruptive and costly', but it says only that intensified US-China decoupling 'could be harmful', not that it has been disruptive and costly.",
+  "memo": "GE v2",
+  "claim": "Tariffs, export controls (including restrictions on rare earth minerals) and US-China decoupling have been and may continue to be disruptive and costly"
+ },
+ "13": {
+  "judge": "unsupported",
+  "reason": "The source reports total_liabilities of $178,781 million (marked as derived) and a liabilities_to_assets ratio of 0.628, so the claim that neither was reported contradicts the data.",
+  "memo": "WMT v1",
+  "claim": "Total liabilities were not reported in the structured data, so the liabilities-to-assets ratio is \"Not found in the filings\""
+ },
+ "14": {
+  "judge": "partially_supported",
+  "reason": "The excerpt shows MSRs and mortgage commitments as market-risk positions, but only under CCB; it does not show them spread across multiple business lines, and 'this matters now' is framing.",
+  "memo": "JPM v1",
+  "claim": "This matters now because rate-sensitive positions such as mortgage servicing rights and mortgage commitments sit across the business lines"
+ },
+ "15": {
+  "judge": "supported",
+  "reason": "Current ratio of 0.79 (FY2026) versus 0.82 (FY2025) matches the XBRL ratios and the current assets/current liabilities figures, and the decline is correct.",
+  "memo": "WMT v2",
+  "claim": "A weaker liquidity cushion. The current ratio was 0.79, down from 0.82"
+ },
+ "16": {
+  "judge": "partially_supported",
+  "reason": "The source supports credit and liquidity risk, interest-rate and commodity price exposure, and financial risks from run-off insurance and banking operations, but it never mentions funding risk and the excerpt does not show currency volatility.",
+  "memo": "GE v1",
+  "claim": "3. Financial and legacy exposures. GE cites credit, funding and liquidity risks, currency, interest-rate and commodity volatility, and risks from its run-off insurance and banking operations"
+ },
+ "17": {
+  "judge": "supported",
+  "reason": "The table shows operating income at 4.2% of net sales in fiscal 2026, down from 4.4% in fiscal 2025.",
+  "memo": "WMT v2",
+  "claim": "Further margin erosion. Operating income was 4.2% of net sales, down from 4.4%"
+ },
+ "18": {
+  "judge": "unsupported",
+  "reason": "The sources give only FY2025 figures (current ratio 1.16, long-term debt $61.6B) with no prior-period or forward data, so a fall in debt or an improvement in the current ratio above 1.16 cannot be determined; the claim is a forward-looking or comparative statement with no support.",
+  "memo": "PFE v1",
+  "claim": "Debt falls and the current ratio improves above 1.16"
+ },
+ "19": {
+  "judge": "partially_supported",
+  "reason": "The current figures check out (long-term debt/equity = 20,469/18,677 \u2248 1.096, and liabilities/assets = 111,271/130,169 \u2248 85.5%), but the prior-year 0.996 and the claimed rise are not in the sources, which cover only FY2025.",
+  "memo": "GE v1",
+  "claim": "Debt to equity rose to 1.096 from 0.996, and liabilities are 85.5% of assets"
+ },
+ "20": {
+  "judge": "partially_supported",
+  "reason": "The interest coverage (12.9x), leverage (debt-to-equity 0.35) and current ratio (0.79) are supported, but the sources give free cash flow for only one year ($14.9B), so 'growing' cannot be verified, and tariff exposure is not mentioned anywhere.",
+  "memo": "WMT v1",
+  "claim": "Overall risk: Low. Walmart has strong interest coverage, moderate leverage and growing free cash flow. The weak spots are a current ratio below 1.0 and exposure to tariffs"
+ },
+ "21": {
+  "judge": "partially_supported",
+  "reason": "FY2025 free cash flow of $7.3B is supported (8,537M \u2212 1,273M = 7,264M), but the sources give only a single-year debt-to-equity of 1.1 and no prior or future data, so a decline in debt to equity and FCF staying near that level cannot be verified.",
+  "memo": "GE v2",
+  "claim": "Free cash flow staying near the FY2025 level of $7.3 billion while debt to equity falls"
+ },
+ "22": {
+  "judge": "partially_supported",
+  "reason": "The source confirms an 8-K dated 2026-06-25 with Item 5.02, but it shows no earlier Item 5.02 8-K, so the word \"another\" is not supported.",
+  "memo": "JPM v1",
+  "claim": "On 2026-06-25, it filed another Item 5.02 8-K"
+ },
+ "23": {
+  "judge": "partially_supported",
+  "reason": "The 4.3% eCommerce contribution to Walmart U.S. comparable sales in fiscal 2026 is stated, but the sources give nothing on operating margins, and gross profit rate rose 22 bps rather than showing the claimed 'stabilizing'.",
+  "memo": "WMT v2",
+  "claim": "Gross profit and operating margins stabilizing, with eCommerce contributing to comparable sales. Walmart U.S. eCommerce added about 4.3% to comparable sales in fiscal 2026"
+ },
+ "24": {
+  "judge": "partially_supported",
+  "reason": "The current ratio of about 1.041 matches 40,596/38,980, but the sources give no prior-period figure, so \"fell\" is unsupported, and nothing identifies \"those customers\".",
+  "memo": "GE v1",
+  "claim": "The current ratio fell to 1.041, so there is little liquidity cushion if those customers weaken"
+ },
+ "25": {
+  "judge": "partially_supported",
+  "reason": "Both 8-Ks (2026-10-13 and 2026-07-14) list Item 2.02 earnings releases, but neither lists Item 7.01 Regulation FD disclosure, so that part of the claim is not in the sources.",
+  "memo": "JPM v1",
+  "claim": "On 2026-10-13 and 2026-07-14, it filed earnings releases (Item 2.02) with Regulation FD disclosures (Item 7.01)"
+ },
+ "26": {
+  "judge": "supported",
+  "reason": "The source states that the FTP benefit for deposits generally decreased more than the decrease in rates paid to deposit holders, which matches the claim.",
+  "memo": "JPM v2",
+  "claim": "The filing also says the deposit funds-transfer-pricing benefit fell by more than the rates paid to depositors"
+ },
+ "27": {
+  "judge": "supported",
+  "reason": "The source shows an 8-K dated 2026-08-04 with Item 2.02 (Results of operations, earnings release), which matches every detail of the claim.",
+  "memo": "PFE v1",
+  "claim": "2026-08-04: an 8-K with an earnings release (Item 2.02)"
+ },
+ "28": {
+  "judge": "partially_supported",
+  "reason": "The excerpt supports antitrust investigations over App Store terms that could force further business changes, and Google search licensing arrangements under government scrutiny, but it never mentions the Digital Markets Act (DMA) or an explicit loss of that licensing revenue.",
+  "memo": "AAPL v2",
+  "claim": "Adverse antitrust or DMA outcomes that force further changes to App Store economics, or loss of Google search licensing revenue"
+ },
+ "29": {
+  "judge": "supported",
+  "reason": "The table shows an SLR of 5.8% at December 31, 2025 against a 5.0% capital ratio requirement.",
+  "memo": "JPM v2",
+  "claim": "The SLR was 5.8% against a 5.0% requirement"
+ },
+ "30": {
+  "judge": "supported",
+  "reason": "The source shows a GE 8-K dated 2026-09-22 listing Item 5.02 (Director or executive officer change) and Item 8.01 (Other events), which matches the claim.",
+  "memo": "GE v1",
+  "claim": "2026-09-22: filed an 8-K reporting a director or executive officer change (Item 5.02) and other events (Item 8.01)"
+ },
+ "31": {
+  "judge": "partially_supported",
+  "reason": "The excerpt says trade restrictions can force supplier changes, make operations expensive and disruptive, and lead to price increases, but it never mentions gross margin, and component availability is only hinted at by a cut-off reference to 'raw materials'.",
+  "memo": "AAPL v1",
+  "claim": "Tariffs and export or import controls can raise costs, limit component availability and hurt gross margin"
+ },
+ "32": {
+  "judge": "partially_supported",
+  "reason": "The first sentence matches the source (a significant majority of manufacturing is done by outsourcing partners located primarily in China mainland, India, Japan, South Korea, Taiwan and Vietnam), but the claim that critical components come from single or limited sources is not stated, because the excerpt cuts off at 'relies on single'.",
+  "memo": "AAPL v1",
+  "claim": "A significant majority of manufacturing is done by outsourcing partners in China mainland, India, Japan, South Korea, Taiwan and Vietnam. Some critical components come from single or limited sources"
+ },
+ "33": {
+  "judge": "partially_supported",
+  "reason": "Greater China net sales of $82,378 million (about $82.4 billion), up 28%, are in the table, but the sources do not say the region matters for production, which is a factual assertion about manufacturing.",
+  "memo": "AAPL v1",
+  "claim": "Greater China net sales were $82.4 billion, up 28%, so this region matters for both demand and production"
+ },
+ "34": {
+  "judge": "partially_supported",
+  "reason": "The 3.1% net margin is supported (net income $21.893B / revenue $713.163B), but the sources say nothing about tariff costs or about being unable to pass them through, and they do not show any margin squeeze.",
+  "memo": "WMT v1",
+  "claim": "Tariff costs that cannot be passed through and squeeze the 3.1% net margin"
+ },
+ "35": {
+  "judge": "partially_supported",
+  "reason": "The XBRL data supports very strong profitability (27.6% net margin, 15.1% revenue growth) and cash generation (operating cash flow $145.1B, free cash flow $136.1B). It contains nothing on tariffs and trade, App Store or Google search antitrust and regulatory pressure, or a trend showing leverage falling (only one year of data, debt-to-equity 0.61). The 'Low' risk rating is an opinion.",
+  "memo": "AAPL v1",
+  "claim": "Overall risk: Low. Profitability and cash generation are very strong and leverage is falling. The main exposures are tariffs and trade, and antitrust and regulatory pressure on App Store and Google search revenue"
+ },
+ "36": {
+  "judge": "partially_supported",
+  "reason": "FY2025 revenue of $45.855 billion is stated, but the FY2024 figure of $38.702 billion is not in the sources; only a rounded 18.5% growth ratio is given, which implies roughly $38.7 billion but cannot confirm the exact number.",
+  "memo": "GE v1",
+  "claim": "FY2025 revenue was $45.855 billion, up from $38.702 billion in FY2024"
+ },
+ "37": {
+  "judge": "supported",
+  "reason": "The source shows a GE 8-K dated 2026-09-08 listing Items 7.01 (Regulation FD disclosure) and 8.01 (Other events), which matches every detail in the claim.",
+  "memo": "GE v1",
+  "claim": "2026-09-08: filed an 8-K with a Regulation FD disclosure (Item 7.01) and other events (Item 8.01)"
+ },
+ "38": {
+  "judge": "unsupported",
+  "reason": "The excerpt cuts off at '$2.7 billion' in wholesale and never mentions borrower fraud, secured lending facilities, or estimated losses from fraud; the only drivers it names are consumer ones (loan growth, the Apple Card transaction, macroeconomic outlook).",
+  "memo": "JPM v2",
+  "claim": "Management cited estimated losses from borrower fraud in certain secured lending facilities in wholesale"
+ },
+ "39": {
+  "judge": "supported",
+  "reason": "The source cites IRA price controls, the MFN Initiatives, and cost containment measures and more restrictive coverage policies as sources of pricing pressure, which matches the claim even though 'payor' is not named explicitly.",
+  "memo": "PFE v1",
+  "claim": "Pricing pressure comes from the IRA, Most-Favored-Nation (MFN) initiatives and payor cost controls"
+ },
+ "40": {
+  "judge": "partially_supported",
+  "reason": "The February 20, 2026 Supreme Court ruling on IEEPA tariffs, the recent Section 301 tariffs, and possible Section 232 semiconductor measures are all in the source, but the claim that new tariffs began in the second quarter of 2025 is not stated in the excerpt.",
+  "memo": "AAPL v1",
+  "claim": "They matter now because new tariffs began in the second quarter of 2025. The Supreme Court struck down certain IEEPA tariffs on February 20, 2026, but Section 301 tariffs have since been imposed and Section 232 semiconductor measures are possible"
+ },
+ "41": {
+  "judge": "supported",
+  "reason": "Both JPM 8-Ks, dated 2026-12-07 and 2026-11-17, list Item 5.02 (Director or executive officer change), which matches the claim.",
+  "memo": "JPM v2",
+  "claim": "Dec 7, 2026 and Nov 17, 2026: director or executive officer change (Item 5.02)"
+ },
+ "42": {
+  "judge": "partially_supported",
+  "reason": "The excerpt shows strong competition as a named risk, including from eCommerce and omnichannel retailers. It does not say that competition and the eCommerce shift are the 'main' pressures, and it never mentions an 'eCommerce shift.' The excerpt also covers other risks, such as fulfillment network complexity.",
+  "memo": "WMT v2",
+  "claim": "The main pressures named in the filing are competition and the eCommerce shift"
+ },
+ "43": {
+  "judge": "partially_supported",
+  "reason": "FCF of $136.1B (operating cash flow $145.1B minus capex $9.0B) exceeds $100B, but the sources give only one year of data, so 'continued deleveraging' cannot be confirmed.",
+  "memo": "AAPL v1",
+  "claim": "Continued deleveraging and free cash flow above $100 billion"
+ },
+ "44": {
+  "judge": "partially_supported",
+  "reason": "Revenue growth (18.5%), net margin (19%) and current ratio (1.04) are supported, but the sources give no prior-year data to show leverage rose, and they do report free cash flow ($7.264B), contradicting the claim that none was returned (only interest coverage is null).",
+  "memo": "GE v1",
+  "claim": "Overall risk: Medium. Revenue growth and margins are strong, but liquidity is thin, with a current ratio near 1.0x. Leverage rose, and the tools returned no interest coverage or free cash flow figures"
+ },
+ "45": {
+  "judge": "partially_supported",
+  "reason": "The sources show total RPO of $190,564 million (about $190.6 billion) at Dec 31, 2025, up from $171.6 billion, and that aftermarket output and engine deliveries 'continued to improve quarter over quarter'. But 'continued RPO growth beyond $190.6 billion' is a forward-looking projection the sources do not state, and 'steady supply improvement' overstates the sources, which say supply chain constraints and inflation will continue.",
+  "memo": "GE v2",
+  "claim": "Continued RPO growth beyond $190.6 billion with steady supply improvement"
+ },
+ "46": {
+  "judge": "partially_supported",
+  "reason": "The source supports that management expects to continue de-levering over time, but it gives no figures or statements showing that de-levering has already happened or that debt to equity is lower.",
+  "memo": "PFE v2",
+  "claim": "Visible de-levering and lower debt to equity. Management says it expects to de-lever"
+ },
+ "47": {
+  "judge": "partially_supported",
+  "reason": "The source says further tariff changes could include additional Section 232 semiconductor measures, but it never mentions retaliation by other countries.",
+  "memo": "AAPL v2",
+  "claim": "New or incremental tariffs, such as Section 232 semiconductor measures, or retaliation by other countries"
+ },
+ "48": {
+  "judge": "partially_supported",
+  "reason": "The FY2025 net income of $8.704 billion matches the XBRL data, but the prior-year figure of $6.556 billion (and so the claimed increase) does not appear in the sources.",
+  "memo": "GE v1",
+  "claim": "FY2025 net income was $8.704 billion, up from $6.556 billion"
+ },
+ "49": {
+  "judge": "supported",
+  "reason": "The filing says Walmart cannot predict with certainty the future impact of the dynamic tariff environment on its results or financial performance, 'which could be material'. This matches the claim that the impact could be material. The framing 'larger than expected' is interpretive and not a separate factual claim.",
+  "memo": "WMT v2",
+  "claim": "Tariffs that turn out larger than expected. The filing says the impact could be material"
+ },
+ "50": {
+  "judge": "supported",
+  "reason": "Current ratio 84,874/107,469 = 0.79, which is below 1. Capex of $26.6B is large, about 64% of operating cash flow ($41.6B) and 3.7% of revenue, so 'heavy' is a fair characterization of a stated figure.",
+  "memo": "WMT v2",
+  "claim": "The current ratio is below 1 at 0.79, and capital spending is heavy"
+ }
+}

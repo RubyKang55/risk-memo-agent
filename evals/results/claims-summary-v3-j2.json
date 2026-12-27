@@ -1,0 +1,13 @@
+{
+  "memos": 10,
+  "claims": 306,
+  "judged": 306,
+  "supported_%": 97.1,
+  "partially_supported_%": 2.6,
+  "unsupported_%": 0.3,
+  "unresolved": 0,
+  "judge_errors": 0,
+  "uncited_sentences_with_numbers": 3,
+  "judge_model": "claude-sonnet-5-5",
+  "judge_prompt": "j2"
+}

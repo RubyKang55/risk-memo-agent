@@ -1,0 +1,172 @@
+﻿id,memo,claim,sources,your_grade (S/P/U),your_note
+1,NVDA v2,More gross margin erosion. Gross margin fell to 71.1% from 75.0%,"[NVDA 10-K 2026 · Item 7 · #23]
+Revenue from sales to customers headquartered outside of the United States accounted for 31% and 41% of total revenue for fiscal years 2026 and 2025, respectively.
+Gross Profit and Gross Margin
+Gross profit consists of total net revenue less cost of revenue. Cost of revenue consists of the cost of semiconductors, including wafer fabrication, assembly, testing and packaging, board and device costs, manufacturing support costs, including labor and overhead associated with such purchases, final test yield fallout, inventory and warranty provisions, memory and component costs, tariffs, and shipping costs. Cost of revenue also includes acquisition-related intangible amortization expense, costs for license and development and service arrangements, IP-related costs, and stock-based compensation related to personnel associated with manufacturing operations.
+Gross margins decreased to 71.1% in fiscal year 2026 from 75.0% in fiscal year 2025 as our business model transitioned from offering Hopper HGX systems to Blackwell full-scale datacenter solutions and a $4.5 billion charge associated with H20 excess inventory and purchase obligations in the first quarter of fiscal year 2026.
+Provisions",S,
+2,KO v2,"Interest coverage falling from 8.3, or debt to equity rising from 1.37","[KO XBRL · FY ending 2025-12-31 · accn 0001628280-26-010047]
+Coca-Cola XBRL data, fiscal year ending 2025-12-31: {""period_end"": ""2025-12-31"", ""revenue"": 47941000000, ""net_income"": 13107000000, ""operating_income"": 13762000000, ""total_assets"": 104816000000, ""total_liabilities"": 70541000000, ""current_assets"": 31044000000, ""current_liabilities"": 21281000000, ""equity"": 32169000000, ""long_term_debt"": 43941000000, ""cash"": 10270000000, ""operating_cash_flow"": 7408000000, ""capex"": 2112000000, ""interest_expense"": 1654000000, ""pretax_income"": 15998000000, ""source_accession"": ""0001628280-26-010047"", ""derived"": [""total_liabilities""], ""ratios"": {""current_ratio"": 1.46, ""debt_to_equity"": 1.37, ""liabilities_to_assets"": 0.673, ""interest_coverage"": 8.3, ""interest_coverage_basis"": ""operating income / interest expense"", ""net_margin"": 0.273, ""free_cash_flow"": 5296000000, ""revenue_growth"": 0.019}}",S,
+3,KO v2,"Another year of currency losses like 2025, when currency cut operating income by 12%","[KO 10-K 2026 · Item 7 · #108]
+(all operating currencies) and for certain individual currencies. These currencies strengthened (weakened) against the U.S. dollar as follows:
+Year Ended December 31,
+2025
+2024
+All operating currencies
+(1)
+%
+(5)
+%
+Australian dollar
+(2)
+(1)
+Brazilian real
+(3)
+(7)
+British pound
+4 
+3 
+Chinese yuan
+— 
+(2)
+Euro
+4 
+— 
+Indian rupee
+(4)
+(1)
+Japanese yen
+2 
+(7)
+Mexican peso
+(4)
+(3)
+Philippine peso
+— 
+(3)
+South African rand
+4 
+1 
+The percentages in the table above do not include the effects of our hedging activities and, therefore, do not reflect the actual impact of fluctuations in foreign currency exchange rates on our operating results. Our hedging activities are designed to mitigate, over time, a portion of the impact of exchange rate fluctuations on our net income.
+The total impact of foreign currency exchange rate fluctuations on net operating revenues, including the effect of our hedging activities, was a decrease of 2% and 5% in 2025 and 2024, respectively. The total impact of foreign currency exchange rate fluctuations on operating income, including the effect of our hedging activities, was a decrease of 12% and 11% in 2025 and 2024, respectively.
+57
+Foreign currency exchange gains",S,
+4,DIS v2,Balance sheet: Long-term debt was $37.14 billion against $35.32 billion a year earlier. Cash was $6.68 billion against $5.70 billion,"[DIS XBRL · FY ending 2026-10-03 · accn 0001744489-26-000066]
+Disney XBRL data, fiscal year ending 2026-10-03: {""period_end"": ""2026-10-03"", ""revenue"": 102344000000, ""net_income"": 9899000000, ""operating_income"": 19728000000, ""total_assets"": 206138000000, ""total_liabilities"": 87433000000, ""current_assets"": 25859000000, ""current_liabilities"": 34907000000, ""equity"": 111600000000, ""long_term_debt"": 37142000000, ""cash"": 6679000000, ""operating_cash_flow"": 19270000000, ""capex"": 8698000000, ""interest_expense"": -1906000000, ""pretax_income"": 14212000000, ""source_accession"": ""0001744489-26-000066"", ""derived"": [""total_liabilities""], ""ratios"": {""current_ratio"": 0.74, ""debt_to_equity"": 0.33, ""liabilities_to_assets"": 0.424, ""interest_coverage"": -10.4, ""interest_coverage_basis"": ""operating income / interest expense"", ""net_margin"": 0.097, ""free_cash_flow"": 10572000000, ""revenue_growth"": 0.084}}
+
+[DIS XBRL · FY ending 2025-09-27 · accn 0001744489-26-000066]
+Disney XBRL data, fiscal year ending 2025-09-27: {""period_end"": ""2025-09-27"", ""revenue"": 94425000000, ""net_income"": 12404000000, ""operating_income"": 17551000000, ""total_assets"": 197514000000, ""total_liabilities"": 82902000000, ""current_assets"": 24267000000, ""current_liabilities"": 34162000000, ""equity"": 109869000000, ""long_term_debt"": 35315000000, ""cash"": 5695000000, ""operating_cash_flow"": 18101000000, ""capex"": 8024000000, ""interest_expense"": -1812000000, ""pretax_income"": 12003000000, ""source_accession"": ""0001744489-26-000066"", ""derived"": [""total_liabilities""], ""ratios"": {""current_ratio"": 0.71, ""debt_to_equity"": 0.32, ""liabilities_to_assets"": 0.42, ""interest_coverage"": -9.7, ""interest_coverage_basis"": ""operating income / interest expense"", ""net_margin"": 0.131, ""free_cash_flow"": 10077000000, ""revenue_growth"": 0.034}}",S,
+5,CAT v2,"Tariff costs exceed the roughly $2.6 billion expected for 2026, or planned mitigation falls short. Management says impact could be around 20 percent higher without mitigating actions","[CAT 10-K 2026 · Item 7 · #8]
+revenues. We expect machine dealer inventory to increase in 2026 and offset the $500 million decrease in 2025. Services revenues are also expected to grow in 2026 as compared to 2025.
+Based on the incremental tariffs announced in 2025 and in place by January 29, 2026, we expect the impact from tariffs to be around $2.6 billion in 2026, which is $800 million higher than incurred in 2025. If we do not take the mitigating actions we plan to take in 2026, the impact from tariffs could be around 20 percent higher. We remain confident that we will manage the impact of tariffs over time. 
+In 2026, we expect restructuring costs of approximately $300 million to $350 million and capital expenditures of around $3.5 billion. We anticipate our 2026 estimated annual effective tax rate to be 23.0 percent, excluding discrete items. 
+First-Quarter 2026 Company Trends and Expectations
+In the first quarter of 2026 as compared to the first quarter of 2025, we expect stronger sales and revenues primarily due to higher sales volume and favorable price realization. We expect higher sales volume to be mainly driven by higher sales of equipment to end users and by the impact from changes in machine dealer",S,
+6,CAT v2,Leverage also rose: debt to equity went from 1.40 to 1.44,"[CAT XBRL · FY ending 2024-12-31 · accn 0000018230-26-000008]
+Caterpillar XBRL data, fiscal year ending 2024-12-31: {""period_end"": ""2024-12-31"", ""revenue"": 64809000000, ""net_income"": null, ""operating_income"": 13072000000, ""total_assets"": 87764000000, ""total_liabilities"": 68270000000, ""current_assets"": 45682000000, ""current_liabilities"": 32272000000, ""equity"": 19494000000, ""long_term_debt"": 27351000000, ""cash"": 6889000000, ""operating_cash_flow"": 12035000000, ""capex"": 1988000000, ""interest_expense"": null, ""pretax_income"": 13373000000, ""source_accession"": ""0000018230-26-000008"", ""derived"": [], ""ratios"": {""current_ratio"": 1.42, ""debt_to_equity"": 1.4, ""liabilities_to_assets"": 0.778, ""interest_coverage"": null, ""interest_coverage_basis"": null, ""net_margin"": null, ""free_cash_flow"": 10047000000, ""revenue_growth"": -0.034}}
+
+[CAT XBRL · FY ending 2025-12-31 · accn 0000018230-26-000008]
+Caterpillar XBRL data, fiscal year ending 2025-12-31: {""period_end"": ""2025-12-31"", ""revenue"": 67589000000, ""net_income"": null, ""operating_income"": 11151000000, ""total_assets"": 98585000000, ""total_liabilities"": 77267000000, ""current_assets"": 52485000000, ""current_liabilities"": 36558000000, ""equity"": 21318000000, ""long_term_debt"": 30696000000, ""cash"": 9980000000, ""operating_cash_flow"": 11739000000, ""capex"": 2821000000, ""interest_expense"": null, ""pretax_income"": 11541000000, ""source_accession"": ""0000018230-26-000008"", ""derived"": [], ""ratios"": {""current_ratio"": 1.44, ""debt_to_equity"": 1.44, ""liabilities_to_assets"": 0.784, ""interest_coverage"": null, ""interest_coverage_basis"": null, ""net_margin"": null, ""free_cash_flow"": 8918000000, ""revenue_growth"": 0.043}}",S,
+7,MSFT v2,"2026-10-28: Item 8.01, other events","[MSFT 8-K 2026-10-28 · accn 0001193125-26-436149]
+{""source"": ""MSFT 8-K 2026-10-28 \u00b7 accn 0001193125-26-436149"", ""date"": ""2026-10-28"", ""form"": ""8-K"", ""items"": [""8.01 Other events""], ""red_flag"": false}",S,
+8,MSFT v2,Interest coverage is operating income / interest expense,"[MSFT XBRL · FY ending 2026-06-30 · accn 0001193125-26-323660]
+Microsoft XBRL data, fiscal year ending 2026-06-30: {""period_end"": ""2026-06-30"", ""revenue"": 331839000000, ""net_income"": 133749000000, ""operating_income"": 155237000000, ""total_assets"": 758376000000, ""total_liabilities"": 315989000000, ""current_assets"": 207710000000, ""current_liabilities"": 168825000000, ""equity"": 442387000000, ""long_term_debt"": 31067000000, ""cash"": 20935000000, ""operating_cash_flow"": 182935000000, ""capex"": 115948000000, ""interest_expense"": 3051000000, ""pretax_income"": 165934000000, ""source_accession"": ""0001193125-26-323660"", ""derived"": [], ""ratios"": {""current_ratio"": 1.23, ""debt_to_equity"": 0.07, ""liabilities_to_assets"": 0.417, ""interest_coverage"": 50.9, ""interest_coverage_basis"": ""operating income / interest expense"", ""net_margin"": 0.403, ""free_cash_flow"": 66987000000, ""revenue_growth"": 0.178}}",S,
+9,DIS v2,"3. Travel and tourism demand for parks and experiences. Park demand depends heavily on the general travel and tourism environment, and on events such as hurricanes and pandemics that can close operations","[DIS 10-K 2026 · Item 1A · #11]
+and other stakeholder perceptions often differ widely and present risks to our reputation and brands. Generally, our results of operations and financial condition are adversely impacted when our entertainment offerings and products and services, as well as our methods to make our offerings and products and services available to consumers, do not align with constantly evolving and often conflicting consumer preferences and tastes or achieve sufficient consumer acceptance.
+A variety of uncontrollable events disrupt our businesses, reduce demand for or consumption of our products and services, impair our ability to provide our products and services or increase the cost of providing our products and services, adversely impacting our results of operations and financial condition.
+The operation of, and demand for and consumption of our products and services, particularly our parks and experiences businesses, are highly dependent on the general environment for travel and tourism, including in the specific regions in which our parks and experiences businesses operate. In addition, we have extensive international operations, including our international theme parks and resorts, which are
+
+[DIS 10-K 2026 · Item 1A · #14]
+in closure of impacted operations or have an extended effect of discouraging consumers from attending our facilities. Moreover, we incur costs to protect against such incidents.
+For example, COVID-19 and measures to prevent its spread impacted our businesses in a number of ways, including the closure of our theme parks and resorts, suspension of cruise ship sailings and guided tours, delayed, or in some cases, shortened or canceled, theatrical releases and disruptions in the production and availability of content, significantly reducing revenues across all of our segments. Certain of our business operations have been temporarily disrupted by payment processing outages and widespread computing failures. Hurricanes have caused park closures and other impacts to the operations of Walt Disney World Resort, adversely affecting segment results, and may do so in the future. The Company has ceased certain operations in certain regions, including in response to sanctions, trade restrictions and related developments, resulting in impairment charges.
+In addition, we derive affiliate fees and royalties from the distribution of our programming, sales of our licensed products and services by",S,
+10,NVDA v2,Clarity on China access that produces real H200 revenue. None had been generated at the time of the filing,"[NVDA 10-K 2026 · Item 7 · #3]
+issues, increased inventory provisions, decreases in product yields and higher material costs, and/or increased warranty costs. Customers may postpone purchasing new architectures or may adopt new technologies more gradually than anticipated, affecting our revenue timing and supply chain expenses.
+In April 2025, the USG informed us that a license is required for exports of our H20 product into the China market. As a result of these requirements, we incurred a $4.5 billion charge in the first quarter of fiscal year 2026 associated with H20 for excess inventory and purchase obligations, as the demand for H20 diminished. In August 2025, the USG granted licenses that would allow us to ship certain H20 products to certain China-based customers. We generated approximately $60 million in H20 revenue under those licenses. 
+In February 2026, the USG granted a license that would allow us to ship small amounts of H200 products to specific China-based customers. To date, we have not generated any revenue under the H200 licensing program, and do not yet know whether any imports will be allowed into China. The license requires that the H200s go through an inspection process in the United States",S,
+11,DIS v2,The current ratio of 0.74 falls further as current liabilities of $34.91 billion outgrow current assets of $25.86 billion,"[DIS XBRL · FY ending 2026-10-03 · accn 0001744489-26-000066]
+Disney XBRL data, fiscal year ending 2026-10-03: {""period_end"": ""2026-10-03"", ""revenue"": 102344000000, ""net_income"": 9899000000, ""operating_income"": 19728000000, ""total_assets"": 206138000000, ""total_liabilities"": 87433000000, ""current_assets"": 25859000000, ""current_liabilities"": 34907000000, ""equity"": 111600000000, ""long_term_debt"": 37142000000, ""cash"": 6679000000, ""operating_cash_flow"": 19270000000, ""capex"": 8698000000, ""interest_expense"": -1906000000, ""pretax_income"": 14212000000, ""source_accession"": ""0001744489-26-000066"", ""derived"": [""total_liabilities""], ""ratios"": {""current_ratio"": 0.74, ""debt_to_equity"": 0.33, ""liabilities_to_assets"": 0.424, ""interest_coverage"": -10.4, ""interest_coverage_basis"": ""operating income / interest expense"", ""net_margin"": 0.097, ""free_cash_flow"": 10572000000, ""revenue_growth"": 0.084}}",S,
+12,CAT v2,"On the other side, management cites a strong backlog and expects 2026 sales growth around the top end of its 5 to 7 percent CAGR target","[CAT 10-K 2026 · Item 7 · #7]
+in 2026 compared to 2025.
+Full-Year 2026 Company Trends and Expectations
+Our expectations assume the Rail division within Power & Energy, as was the case through year-end 2025. In March 2026, we will file a Form 8-K recasting historical periods to reflect the movement of the Rail division to Resource Industries. This will establish an appropriate baseline for evaluating future segment-level performance and expectations. If necessary, we will also update any segment specific forward-looking assumptions impacted by this change. There will be no impact on the enterprise-wide assumptions due to the Rail division recast.
+For the full-year 2026, we anticipate sales and revenues to grow around the top end of our 5 to 7 percent compound annual growth rate (CAGR) target, as compared to 2025. The strong backlog coupled with healthy end markets supports our expectations for sales volume growth in all three primary segments, as well as favorable price realization of about 2 percent of sales and revenues. We expect machine dealer inventory to increase in 2026 and offset the $500 million decrease in 2025. Services revenues are also expected to grow in 2026 as compared to 2025.
+Based on the",S,
+13,KO v2,The second is currency: foreign exchange cut operating income by 12% in 2025,"[KO 10-K 2026 · Item 7 · #64]
+42.1 
+Bottling Investments
+7.4 
+8.0 
+Corporate
+*
+*
+* Calculation is not meaningful.
+Operating income was $13,762 million in 2025, compared to $9,992 million in 2024, an increase of $3,770 million, or 38%. The increases in operating income and operating margin were primarily driven by lower other operating charges, due to the prior year remeasurement of our contingent consideration liability to fair value in conjunction with the fairlife acquisition, concentrate sales volume growth of 1% and favorable pricing initiatives. These items were partially offset by higher commodity costs and an unfavorable foreign currency exchange rate impact.
+48
+In 2025, fluctuations in foreign currency exchange rates, including the effects of our hedging activities, unfavorably impacted consolidated operating income by 12% due to a stronger U.S. dollar compared to certain foreign currencies, including the Mexican peso, Argentine peso, Brazilian real and Turkish lira, which had an unfavorable impact on our Latin America and EMEA operating segments. The unfavorable impact of a stronger U.S. dollar compared to the currencies listed above was partially offset by the impact of a weaker U.S. dollar compared",S,
+14,KO v2,An Eleventh Circuit ruling that upholds the Tax Court. The company says it would then lose the $6.0 billion deposit and could face about $14 billion more for 2010–2025,"[KO 10-K 2026 · Item 7 · #85]
+affirming such positions and intends to vigorously defend our positions utilizing every available avenue of appeal. While the Company believes that it is more likely than not that we will ultimately prevail in this litigation upon appeal, it is possible that all, or some portion of, the adjustments proposed by the IRS and sustained by the Tax Court could ultimately be upheld. In that event, the Company would not receive a refund of the applicable portion or all of the $6.0 billion it paid in response to the IRS invoices issued in September 2024 and the related accrued interest receivable of $385 million as of December 31, 2025. Additionally, the Company would likely be subject to significant additional liabilities for subsequent years, which could have a material adverse impact on the Company’s financial position, results of operations and cash flows. The Company estimates that the potential aggregate remaining incremental tax and interest liability for the tax years 2010 through 2025 could be approximately $14 billion as of December 31, 2025. Additional income tax and interest on any unpaid potential liabilities for the 2010 through 2025 tax years would continue to accrue until",P,"Source does not identify the Eleventh Circuit and states that some or all of the $6B payment may not be refunded, rather than confirming a full loss"
+15,KO v2,Why now: Currency changes reduced 2025 net operating revenues by 2% and operating income by 12%,"[KO 10-K 2026 · Item 7 · #108]
+(all operating currencies) and for certain individual currencies. These currencies strengthened (weakened) against the U.S. dollar as follows:
+Year Ended December 31,
+2025
+2024
+All operating currencies
+(1)
+%
+(5)
+%
+Australian dollar
+(2)
+(1)
+Brazilian real
+(3)
+(7)
+British pound
+4 
+3 
+Chinese yuan
+— 
+(2)
+Euro
+4 
+— 
+Indian rupee
+(4)
+(1)
+Japanese yen
+2 
+(7)
+Mexican peso
+(4)
+(3)
+Philippine peso
+— 
+(3)
+South African rand
+4 
+1 
+The percentages in the table above do not include the effects of our hedging activities and, therefore, do not reflect the actual impact of fluctuations in foreign currency exchange rates on our operating results. Our hedging activities are designed to mitigate, over time, a portion of the impact of exchange rate fluctuations on our net income.
+The total impact of foreign currency exchange rate fluctuations on net operating revenues, including the effect of our hedging activities, was a decrease of 2% and 5% in 2025 and 2024, respectively. The total impact of foreign currency exchange rate fluctuations on operating income, including the effect of our hedging activities, was a decrease of 12% and 11% in 2025 and 2024, respectively.
+57
+Foreign currency exchange gains",S,
+16,DIS v2,Overall risk: Low. Disney is profitable and generates strong cash. Operating cash flow was $19.27 billion and free cash flow was $10.57 billion in FY2026,"[DIS XBRL · FY ending 2026-10-03 · accn 0001744489-26-000066]
+Disney XBRL data, fiscal year ending 2026-10-03: {""period_end"": ""2026-10-03"", ""revenue"": 102344000000, ""net_income"": 9899000000, ""operating_income"": 19728000000, ""total_assets"": 206138000000, ""total_liabilities"": 87433000000, ""current_assets"": 25859000000, ""current_liabilities"": 34907000000, ""equity"": 111600000000, ""long_term_debt"": 37142000000, ""cash"": 6679000000, ""operating_cash_flow"": 19270000000, ""capex"": 8698000000, ""interest_expense"": -1906000000, ""pretax_income"": 14212000000, ""source_accession"": ""0001744489-26-000066"", ""derived"": [""total_liabilities""], ""ratios"": {""current_ratio"": 0.74, ""debt_to_equity"": 0.33, ""liabilities_to_assets"": 0.424, ""interest_coverage"": -10.4, ""interest_coverage_basis"": ""operating income / interest expense"", ""net_margin"": 0.097, ""free_cash_flow"": 10572000000, ""revenue_growth"": 0.084}}",S,
+17,KO v2,"An Eighth Circuit ruling in the 3M case on October 1, 2025 reversed the Tax Court judgment in that case and supports KO's position","[KO 10-K 2026 · Item 7 · #82]
+compensation plans.
+We are currently in litigation with the IRS for tax years 2007 through 2009. On November 18, 2020, the Tax Court issued the Opinion in which it predominantly sided with the IRS. On November 8, 2023, the Tax Court issued a supplemental opinion, siding with the IRS in concluding both that certain U.S. tax regulations (known as the blocked-income regulations) that address the effect of certain Brazilian legal restrictions on royalty payments by the Company’s licensee in Brazil apply to the Company’s operations and that the Tax Court opinion in the 3M case controlled as to the validity of those regulations. On October 1, 2025, the U.S. Court of Appeals for the Eighth Circuit issued an opinion reversing the judgment of the Tax Court in the 3M case. In its decision, the court concluded that the blocked-income regulation was inconsistent with IRC Section 482 and that the IRS therefore could not reallocate income from 3M’s subsidiary in Brazil to 3M in contravention of Brazilian restrictions on the payment of royalties. Further, the U.S. Court of Appeals for the Eighth Circuit specifically rejected the IRS’ argument that the ability of 3M’s subsidiary in Brazil to pay",S,
+18,NVDA v2,"Loss of, or a sharp order cut from, one of the two largest direct customers, which were 22% and 14% of FY2026 revenue","[NVDA 10-K 2026 · Item 7 · #21]
+Certain direct customers may use either internal resources or third-party system integrators to complete their build. We refer to indirect customers as those who purchase products through our direct customers; indirect customers include CSPs, Neocloud builders, AI model makers, enterprises, and public sector entities. Our revenue is concentrated among a limited number of direct and indirect customers and this trend may continue.
+Direct Customers – For fiscal year 2026, sales to one direct customer represented 22% of total revenue and sales to another direct customer represented 14% of total revenue, all of which were primarily attributable to the Compute & Networking segment.
+For fiscal year 2025, sales to one direct customer represented 12% of total revenue and sales to two direct customers each represented 11% of total revenue, all of which were primarily attributable to the Compute & Networking segment.
+For fiscal year 2024, sales to one direct customer represented 13% of total revenue, and were primarily attributable to the Compute & Networking segment.
+Indirect Customers – Indirect customer revenue is an estimation based upon multiple factors including customer purchase order",S,
+19,CAT v2,"Cat Financial's covenant interest coverage (1.53 to 1) moves toward the 1.15 minimum, or its leverage (8.21 to 1) moves toward the 10 to 1 maximum","[CAT 10-K 2026 · Item 7 · #45]
+billion (of which $1.250 billion is available to MP&E) expires in August 2030.
+At December 31, 2025, Caterpillar’s consolidated net worth was $21.388 billion, which was above the $9.000 billion required under the Credit Facility. The consolidated net worth is defined as the consolidated shareholders' equity including preferred stock but excluding the pension and other postretirement benefits balance within AOCI.
+38
+Table of Contents
+At December 31, 2025, Cat Financial’s covenant interest coverage ratio was 1.53 to 1. This was above the 1.15 to 1 minimum ratio, calculated as (1) profit excluding income taxes, interest expense and net gain/(loss) from interest rate derivatives to (2) interest expense calculated at the end of each fiscal quarter for the prior four consecutive fiscal quarter period, required by the Credit Facility.
+In addition, at December 31, 2025, Cat Financial’s six-month covenant leverage ratio was 7.65 to 1 and year-end covenant leverage ratio was 8.21 to 1. This was below the maximum ratio of debt to net worth of 10 to 1, calculated (1) on a monthly basis as the average of the leverage ratios determined on the last day of each of the six preceding calendar",S,
+20,KO v2,An appeal win for KO. The company believes it is more likely than not to prevail,"[KO 10-K 2026 · Item 7 · #85]
+affirming such positions and intends to vigorously defend our positions utilizing every available avenue of appeal. While the Company believes that it is more likely than not that we will ultimately prevail in this litigation upon appeal, it is possible that all, or some portion of, the adjustments proposed by the IRS and sustained by the Tax Court could ultimately be upheld. In that event, the Company would not receive a refund of the applicable portion or all of the $6.0 billion it paid in response to the IRS invoices issued in September 2024 and the related accrued interest receivable of $385 million as of December 31, 2025. Additionally, the Company would likely be subject to significant additional liabilities for subsequent years, which could have a material adverse impact on the Company’s financial position, results of operations and cash flows. The Company estimates that the potential aggregate remaining incremental tax and interest liability for the tax years 2010 through 2025 could be approximately $14 billion as of December 31, 2025. Additional income tax and interest on any unpaid potential liabilities for the 2010 through 2025 tax years would continue to accrue until",S,

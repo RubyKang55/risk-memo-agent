@@ -1,0 +1,15 @@
+.env
+.venv/
+__pycache__/
+data/raw/
+data/facts/
+data/filings/
+data/chroma/
+*.pyc
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# traces/ and evals/results/ ARE committed: they are the evidence behind the results (~3 MB).
+# data/ (downloaded SEC filings, ~100 MB) is not: re-download with python -m data.fetch_filings

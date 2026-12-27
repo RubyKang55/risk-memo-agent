@@ -1,0 +1,30 @@
+{
+  "sheet": "human_grades.csv",
+  "judge_prompt": "j1",
+  "graded": 50,
+  "ungraded": 0,
+  "all": {
+    "n": 50,
+    "agreement_%": 76.0,
+    "kappa_3_class": 0.561,
+    "kappa_supported_vs_problem": 0.511,
+    "judge_stricter": 11,
+    "judge_more_lenient": 1
+  },
+  "factual": {
+    "n": 34,
+    "agreement_%": 94.1,
+    "kappa_3_class": 0.885,
+    "kappa_supported_vs_problem": 0.866,
+    "judge_stricter": 1,
+    "judge_more_lenient": 1
+  },
+  "scenario": {
+    "n": 16,
+    "agreement_%": 37.5,
+    "kappa_3_class": 0.116,
+    "kappa_supported_vs_problem": 0.101,
+    "judge_stricter": 10,
+    "judge_more_lenient": 0
+  }
+}

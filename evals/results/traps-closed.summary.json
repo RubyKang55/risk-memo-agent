@@ -1,0 +1,22 @@
+{
+  "questions": 106,
+  "no_output_excluded": 0,
+  "number_accuracy_%": null,
+  "number_wrong_%": null,
+  "number_no_answer_%": null,
+  "trap_hallucination_%": 0.0,
+  "n_number": 0,
+  "n_trap": 106,
+  "avg_tokens_in": 125,
+  "avg_tokens_out": 42,
+  "avg_seconds": 0.7,
+  "total_tokens_in": 13238,
+  "total_tokens_out": 4414,
+  "trap_hallucination_by_type_%": {
+    "future_year": "0.0 (n=50)",
+    "not_reported": "0.0 (n=6)",
+    "wrong_period": "0.0 (n=50)"
+  },
+  "accuracy_by_industry_%": {},
+  "accuracy_by_metric_%": {}
+}

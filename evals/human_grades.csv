@@ -1,0 +1,376 @@
+﻿id,memo,claim,sources,your_grade (S/P/U),your_note
+1,JPM v1,"1. Credit risk. The firm is exposed to credit risk across consumer and wholesale lending, securities financing, its investment securities portfolio and cash placed with banks","[JPM 10-K 2026 · Item 7 · #212]
+securities financing activities. The Firm is also exposed to credit risk through its investment securities portfolio and cash placed with banks.
+Credit Risk Management monitors and measures credit risk throughout the Firm, and defines credit risk policies, procedures and limits. The Firm’s credit risk management governance includes the following activities:
+•Maintaining a credit risk policy framework
+•Monitoring and measuring credit risk across all portfolio segments, including transaction and exposure approval
+•Setting industry and geographic concentration limits, as appropriate, and setting guidelines for credit review and analysis
+•Assigning and maintaining credit approval authorities in connection with the approval of credit exposure
+•Monitoring and independent assessment of criticized exposures and delinquent loans, and
+•Estimating credit losses, including periodic review and refinement of underlying assumptions, and supporting appropriate credit risk-based capital management
+Risk identification and measurement
+To measure credit risk, the Firm employs several methodologies for estimating the likelihood of obligor or counterparty default. Methodologies for measuring credit",P,
+2,WMT v1,A further decline in the current ratio from 0.79,"[WMT XBRL · FY ending 2026-01-31 · accn 0000104169-26-000055]
+Walmart XBRL data, fiscal year ending 2026-01-31: {""period_end"": ""2026-01-31"", ""revenue"": 713163000000, ""net_income"": 21893000000, ""operating_income"": 29825000000, ""total_assets"": 284668000000, ""total_liabilities"": 178781000000, ""current_assets"": 84874000000, ""current_liabilities"": 107469000000, ""equity"": 99617000000, ""long_term_debt"": 34624000000, ""cash"": 10727000000, ""operating_cash_flow"": 41565000000, ""capex"": 26642000000, ""interest_expense"": 2318000000, ""pretax_income"": 29469000000, ""source_accession"": ""0000104169-26-000055"", ""derived"": [""total_liabilities""], ""ratios"": {""current_ratio"": 0.79, ""debt_to_equity"": 0.35, ""liabilities_to_assets"": 0.628, ""interest_coverage"": 12.9, ""interest_coverage_basis"": ""operating income / interest expense"", ""net_margin"": 0.031, ""free_cash_flow"": 14923000000, ""revenue_growth"": 0.047}}",S,
+3,JPM v1,"Overall risk: Low - JPM is very profitable and has a growing equity base. The main caveat is that it is a highly leveraged bank, with liabilities at 91.8% of assets","[JPM XBRL · FY ending 2025-12-31 · accn 0001628280-26-008131]
+JPMorgan Chase XBRL data, fiscal year ending 2025-12-31: {""period_end"": ""2025-12-31"", ""revenue"": 182447000000, ""net_income"": 57048000000, ""operating_income"": null, ""total_assets"": 4424900000000, ""total_liabilities"": 4062462000000, ""current_assets"": null, ""current_liabilities"": null, ""equity"": 362438000000, ""long_term_debt"": 435206000000, ""cash"": 343338000000, ""operating_cash_flow"": -147782000000, ""capex"": null, ""interest_expense"": 97898000000, ""pretax_income"": 72595000000, ""source_accession"": ""0001628280-26-008131"", ""derived"": [], ""ratios"": {""current_ratio"": null, ""debt_to_equity"": 1.2, ""liabilities_to_assets"": 0.918, ""interest_coverage"": null, ""interest_coverage_basis"": ""not meaningful for banks (interest is mostly paid to depositors)"", ""net_margin"": 0.313, ""free_cash_flow"": null, ""revenue_growth"": 0.028}}",P,Growing equity base is unsupported because no prior-year equity data is provided. Profitability and leverage are supported.
+4,WMT v2,Its strategy also depends on heavy investment that may not pay off,"[WMT 10-K 2026 · Item 1A · #1]
+affect our market position, net sales and financial performance.
+The retail business continues to rapidly evolve with consumers embracing the digital shopping experience and expecting a robust online marketplace of goods available for purchase and delivery. As a result, the portion of total consumer expenditures with retailers and wholesale clubs occurring through digital platforms is increasing and the pace of this increase could continue to accelerate.
+Our strategy, which includes investments in eCommerce, technology, AI, talent, supply chain automation and enhancements, advertising, acquisitions, joint ventures, new store and club openings and remodels and other customer initiatives, may not adequately or effectively allow us to continue to grow our omnichannel business offerings, increase comparable sales or maintain or grow our overall market position. The success of this strategy will depend in large measure on our ability to continue building and delivering a seamless omnichannel shopping experience and interconnected ecosystem for our customers that deepens and maintains our relationships with our customers across our various businesses and partnerships. Customers are",S,
+5,AAPL v2,"Sustained free cash flow near the FY2026 level of $136.1 billion, alongside continued debt reduction","[AAPL XBRL · FY ending 2026-09-26 · accn 0000320193-26-000026]
+Apple XBRL data, fiscal year ending 2026-09-26: {""period_end"": ""2026-09-26"", ""revenue"": 478834000000, ""net_income"": 132175000000, ""operating_income"": 158063000000, ""total_assets"": 404548000000, ""total_liabilities"": 292455000000, ""current_assets"": 173857000000, ""current_liabilities"": 169915000000, ""equity"": 112093000000, ""long_term_debt"": 68208000000, ""cash"": 36305000000, ""operating_cash_flow"": 145097000000, ""capex"": 9041000000, ""interest_expense"": null, ""pretax_income"": 159237000000, ""source_accession"": ""0000320193-26-000026"", ""derived"": [], ""ratios"": {""current_ratio"": 1.02, ""debt_to_equity"": 0.61, ""liabilities_to_assets"": 0.723, ""interest_coverage"": null, ""interest_coverage_basis"": null, ""net_margin"": 0.276, ""free_cash_flow"": 136056000000, ""revenue_growth"": 0.151}}",P,"FY2026 free cash flow is supported, but continued debt reduction cannot be verified without prior-year debt data."
+6,PFE v1,"FY2025 revenue was $62.6 billion, down from $63.6 billion in FY2024. That is a decline of about $1.05 billion","[PFE XBRL · FY ending 2025-12-31 · accn 0000078003-26-000026]
+Pfizer XBRL data, fiscal year ending 2025-12-31: {""period_end"": ""2025-12-31"", ""revenue"": 62579000000, ""net_income"": 7771000000, ""operating_income"": null, ""total_assets"": 208160000000, ""total_liabilities"": 121385000000, ""current_assets"": 42898000000, ""current_liabilities"": 36984000000, ""equity"": 86476000000, ""long_term_debt"": 61641000000, ""cash"": 1142000000, ""operating_cash_flow"": 11704000000, ""capex"": 2629000000, ""interest_expense"": 2671000000, ""pretax_income"": 7520000000, ""source_accession"": ""0000078003-26-000026"", ""derived"": [], ""ratios"": {""current_ratio"": 1.16, ""debt_to_equity"": 0.71, ""liabilities_to_assets"": 0.583, ""interest_coverage"": 3.8, ""interest_coverage_basis"": ""(pre-tax income + interest expense) / interest expense"", ""net_margin"": 0.124, ""free_cash_flow"": 9075000000, ""revenue_growth"": -0.016}}
+
+[PFE XBRL · FY ending 2024-12-31 · accn 0000078003-26-000026]
+Pfizer XBRL data, fiscal year ending 2024-12-31: {""period_end"": ""2024-12-31"", ""revenue"": 63627000000, ""net_income"": 8031000000, ""operating_income"": null, ""total_assets"": 213396000000, ""total_liabilities"": 124899000000, ""current_assets"": 50358000000, ""current_liabilities"": 42995000000, ""equity"": 88203000000, ""long_term_debt"": 57405000000, ""cash"": 1043000000, ""operating_cash_flow"": 12744000000, ""capex"": 2909000000, ""interest_expense"": 3091000000, ""pretax_income"": 8023000000, ""source_accession"": ""0000078003-26-000026"", ""derived"": [], ""ratios"": {""current_ratio"": 1.17, ""debt_to_equity"": 0.65, ""liabilities_to_assets"": 0.585, ""interest_coverage"": 3.6, ""interest_coverage_basis"": ""(pre-tax income + interest expense) / interest expense"", ""net_margin"": 0.126, ""free_cash_flow"": 9835000000, ""revenue_growth"": 0.068}}",S,
+7,PFE v1,"Overall risk: Medium. Pfizer is profitable and generates solid free cash flow, but it carries $61.6 billion of long-term debt and expects patent and exclusivity expiries to cut revenue significantly from 2026 through 2030","[PFE XBRL · FY ending 2025-12-31 · accn 0000078003-26-000026]
+Pfizer XBRL data, fiscal year ending 2025-12-31: {""period_end"": ""2025-12-31"", ""revenue"": 62579000000, ""net_income"": 7771000000, ""operating_income"": null, ""total_assets"": 208160000000, ""total_liabilities"": 121385000000, ""current_assets"": 42898000000, ""current_liabilities"": 36984000000, ""equity"": 86476000000, ""long_term_debt"": 61641000000, ""cash"": 1142000000, ""operating_cash_flow"": 11704000000, ""capex"": 2629000000, ""interest_expense"": 2671000000, ""pretax_income"": 7520000000, ""source_accession"": ""0000078003-26-000026"", ""derived"": [], ""ratios"": {""current_ratio"": 1.16, ""debt_to_equity"": 0.71, ""liabilities_to_assets"": 0.583, ""interest_coverage"": 3.8, ""interest_coverage_basis"": ""(pre-tax income + interest expense) / interest expense"", ""net_margin"": 0.124, ""free_cash_flow"": 9075000000, ""revenue_growth"": -0.016}}
+
+[PFE 10-K 2026 · Item 1A · #10]
+liability litigation, unexpected side effects or safety concerns, regulatory proceedings or investigations, lower governmental and/or regulatory confidence, negative publicity affecting doctor or patient confidence, pressure from competitive products, changes in recommendations and coverage, changes in labeling, pricing and access pressures, including those related to the IRA and MFN, or supply shortages or if a new, more effective product should be introduced, the adverse impact on our revenues could be significant and our revenue forecasts and expectations could prove to be inaccurate and we may fail to meet these expectations. In particular, certain of our products have experienced patent-based expirations or loss of regulatory exclusivity in certain markets in the last few years, and we expect certain products to face new or increased generic competition over the next few years. We anticipate a significant reduction of revenue from patent-based or regulatory exclusivity expiries in 2026 through 2030 as several of our in-line products experience these expirations. In addition, patents covering a number of our best-selling products are, or have been, the subject of pending legal",S,
+8,GE v1,"Operating cash flow was $8.537 billion, up from $4.710 billion","[GE XBRL · FY ending 2025-12-31 · accn 0000040545-26-000008]
+GE Aerospace XBRL data, fiscal year ending 2025-12-31: {""period_end"": ""2025-12-31"", ""revenue"": 45855000000, ""net_income"": 8704000000, ""operating_income"": null, ""total_assets"": 130169000000, ""total_liabilities"": 111271000000, ""current_assets"": 40596000000, ""current_liabilities"": 38980000000, ""equity"": 18677000000, ""long_term_debt"": 20469000000, ""cash"": 12392000000, ""operating_cash_flow"": 8537000000, ""capex"": 1273000000, ""interest_expense"": null, ""pretax_income"": 10000000000, ""source_accession"": ""0000040545-26-000008"", ""derived"": [], ""ratios"": {""current_ratio"": 1.04, ""debt_to_equity"": 1.1, ""liabilities_to_assets"": 0.855, ""interest_coverage"": null, ""interest_coverage_basis"": null, ""net_margin"": 0.19, ""free_cash_flow"": 7264000000, ""revenue_growth"": 0.185}}",P,"FY2025 operating cash flow of $8.537 billion is supported, but the prior-year value of $4.710 billion and the increase cannot be verified."
+9,PFE v1,A credit rating downgrade follows the acquisition debt,"[PFE XBRL · FY ending 2025-12-31 · accn 0000078003-26-000026]
+Pfizer XBRL data, fiscal year ending 2025-12-31: {""period_end"": ""2025-12-31"", ""revenue"": 62579000000, ""net_income"": 7771000000, ""operating_income"": null, ""total_assets"": 208160000000, ""total_liabilities"": 121385000000, ""current_assets"": 42898000000, ""current_liabilities"": 36984000000, ""equity"": 86476000000, ""long_term_debt"": 61641000000, ""cash"": 1142000000, ""operating_cash_flow"": 11704000000, ""capex"": 2629000000, ""interest_expense"": 2671000000, ""pretax_income"": 7520000000, ""source_accession"": ""0000078003-26-000026"", ""derived"": [], ""ratios"": {""current_ratio"": 1.16, ""debt_to_equity"": 0.71, ""liabilities_to_assets"": 0.583, ""interest_coverage"": 3.8, ""interest_coverage_basis"": ""(pre-tax income + interest expense) / interest expense"", ""net_margin"": 0.124, ""free_cash_flow"": 9075000000, ""revenue_growth"": -0.016}}
+
+[PFE 10-K 2026 · Item 1A · #70]
+and our ability to successfully identify, structure and execute transactions, including the ability to satisfy closing conditions in the anticipated timeframes or at all, and our ability to successfully integrate acquired businesses and develop and commercialize acquired products. Pursuing, executing and consummating these transactions may require substantial investment, which may require us to obtain additional equity or debt financing, which has in the past and could in the future result in increased leverage and/or a downgrade of our credit ratings and could limit our ability to obtain future financing. We incurred substantial indebtedness to fund certain of our acquisitions. For example, we financed a portion of the acquisitions of Seagen and Metsera with the proceeds from the issuance of long-term debt, plus additional short-term indebtedness issued prior to such acquisitions. Such short-term indebtedness was subsequently repaid. The amount of debt that we have incurred could have significant consequences including, among other things, reducing our operating or financial flexibility, requiring a portion of our cash flow from operations to make interest payments and reducing",S,
+10,WMT v1,"Free cash flow shrinking as capex rises, given capex of $26.6 billion against operating cash flow of $41.6 billion","[WMT XBRL · FY ending 2026-01-31 · accn 0000104169-26-000055]
+Walmart XBRL data, fiscal year ending 2026-01-31: {""period_end"": ""2026-01-31"", ""revenue"": 713163000000, ""net_income"": 21893000000, ""operating_income"": 29825000000, ""total_assets"": 284668000000, ""total_liabilities"": 178781000000, ""current_assets"": 84874000000, ""current_liabilities"": 107469000000, ""equity"": 99617000000, ""long_term_debt"": 34624000000, ""cash"": 10727000000, ""operating_cash_flow"": 41565000000, ""capex"": 26642000000, ""interest_expense"": 2318000000, ""pretax_income"": 29469000000, ""source_accession"": ""0000104169-26-000055"", ""derived"": [""total_liabilities""], ""ratios"": {""current_ratio"": 0.79, ""debt_to_equity"": 0.35, ""liabilities_to_assets"": 0.628, ""interest_coverage"": 12.9, ""interest_coverage_basis"": ""operating income / interest expense"", ""net_margin"": 0.031, ""free_cash_flow"": 14923000000, ""revenue_growth"": 0.047}}",S,
+11,GE v1,"Cash was $12.392 billion, down from $13.619 billion. Long-term debt was $20.469 billion, up from $19.273 billion","[GE XBRL · FY ending 2025-12-31 · accn 0000040545-26-000008]
+GE Aerospace XBRL data, fiscal year ending 2025-12-31: {""period_end"": ""2025-12-31"", ""revenue"": 45855000000, ""net_income"": 8704000000, ""operating_income"": null, ""total_assets"": 130169000000, ""total_liabilities"": 111271000000, ""current_assets"": 40596000000, ""current_liabilities"": 38980000000, ""equity"": 18677000000, ""long_term_debt"": 20469000000, ""cash"": 12392000000, ""operating_cash_flow"": 8537000000, ""capex"": 1273000000, ""interest_expense"": null, ""pretax_income"": 10000000000, ""source_accession"": ""0000040545-26-000008"", ""derived"": [], ""ratios"": {""current_ratio"": 1.04, ""debt_to_equity"": 1.1, ""liabilities_to_assets"": 0.855, ""interest_coverage"": null, ""interest_coverage_basis"": null, ""net_margin"": 0.19, ""free_cash_flow"": 7264000000, ""revenue_growth"": 0.185}}",P,"FY2025 cash and long-term debt figures are supported, but prior-year values and historical changes cannot be verified from the provided source."
+12,GE v2,"Tariffs, export controls (including restrictions on rare earth minerals) and US-China decoupling have been and may continue to be disruptive and costly","[GE 10-K 2026 · Item 1A · #2]
+Accordingly, our operations and execution are subject to the effects of global economic trends, geopolitical risks and demand or supply shocks from events such as war or international conflict, a major terrorist attack, natural disasters or actual or threatened public health pandemics or other emergencies. Political developments or policy shifts in areas such as tariffs, export controls, including restrictions on rare earth minerals or other trade barriers, sanctions, technical or local content regulations, currency controls, global tax laws or other laws and policies, have been and may continue to be disruptive and costly to our business. These can interfere with our global operating model, supply chain, production costs, customer relationships and competitive position. Escalation of tariffs or any other specific trade tensions, including intensified decoupling between the U.S. and China, or in global trade conflict more broadly could be harmful to global economic growth or to our business in or with China or other countries. Our operations and performance are also affected by local and regional economic environments, supply chain constraints and policies in the U.S. and other",P,"Tariffs and export controls are fully supported, but US-China decoupling is described as a potential future risk rather than an explicitly confirmed historical impact."
+13,WMT v1,"Total liabilities were not reported in the structured data, so the liabilities-to-assets ratio is ""Not found in the filings""","[WMT XBRL · FY ending 2026-01-31 · accn 0000104169-26-000055]
+Walmart XBRL data, fiscal year ending 2026-01-31: {""period_end"": ""2026-01-31"", ""revenue"": 713163000000, ""net_income"": 21893000000, ""operating_income"": 29825000000, ""total_assets"": 284668000000, ""total_liabilities"": 178781000000, ""current_assets"": 84874000000, ""current_liabilities"": 107469000000, ""equity"": 99617000000, ""long_term_debt"": 34624000000, ""cash"": 10727000000, ""operating_cash_flow"": 41565000000, ""capex"": 26642000000, ""interest_expense"": 2318000000, ""pretax_income"": 29469000000, ""source_accession"": ""0000104169-26-000055"", ""derived"": [""total_liabilities""], ""ratios"": {""current_ratio"": 0.79, ""debt_to_equity"": 0.35, ""liabilities_to_assets"": 0.628, ""interest_coverage"": 12.9, ""interest_coverage_basis"": ""operating income / interest expense"", ""net_margin"": 0.031, ""free_cash_flow"": 14923000000, ""revenue_growth"": 0.047}}",U,The source contains derived total liabilities of $178.781 billion and a liabilities-to-assets ratio of 0.628. The claim incorrectly states that these values are unavailable.
+14,JPM v1,This matters now because rate-sensitive positions such as mortgage servicing rights and mortgage commitments sit across the business lines,"[JPM 10-K 2026 · Item 7 · #289]
+as well as positions which give rise to market risk and certain measures used to capture those risks, for each LOB and Corporate. 
+In addition to the predominant business activities, each LOB and Corporate may engage in principal investing activities. To the extent principal investments are deemed market risk sensitive, they are reflected in relevant risk measures and captured in the table below. Refer to Investment Portfolio Risk Management on page 132 for additional discussion on principal investments.
+LOBs and Corporate
+Predominant business activities 
+Related market risks
+Positions included in Risk Management VaR
+Positions included in earnings-at-risk 
+Positions included in other sensitivity-based measures
+CCB
+•Originates and services mortgage loans 
+•Originates loans and takes deposits
+•Risk from changes in the probability of newly originated mortgage commitments closing
+•Interest rate risk and prepayment risk
+•Mortgage commitments, classified as derivatives
+•Warehouse loans that are fair value option elected, classified as loans – debt instruments
+•MSRs
+•Hedges of mortgage commitments, warehouse loans and MSRs, classified as derivatives
+•Interest-only and mortgage-backed",P,"Mortgage servicing rights and mortgage commitments are supported for CCB, but their presence across multiple business lines is not established."
+15,WMT v2,"A weaker liquidity cushion. The current ratio was 0.79, down from 0.82","[WMT XBRL · FY ending 2026-01-31 · accn 0000104169-26-000055]
+Walmart XBRL data, fiscal year ending 2026-01-31: {""period_end"": ""2026-01-31"", ""revenue"": 713163000000, ""net_income"": 21893000000, ""operating_income"": 29825000000, ""total_assets"": 284668000000, ""total_liabilities"": 178781000000, ""current_assets"": 84874000000, ""current_liabilities"": 107469000000, ""equity"": 99617000000, ""long_term_debt"": 34624000000, ""cash"": 10727000000, ""operating_cash_flow"": 41565000000, ""capex"": 26642000000, ""interest_expense"": 2318000000, ""pretax_income"": 29469000000, ""source_accession"": ""0000104169-26-000055"", ""derived"": [""total_liabilities""], ""ratios"": {""current_ratio"": 0.79, ""debt_to_equity"": 0.35, ""liabilities_to_assets"": 0.628, ""interest_coverage"": 12.9, ""interest_coverage_basis"": ""operating income / interest expense"", ""net_margin"": 0.031, ""free_cash_flow"": 14923000000, ""revenue_growth"": 0.047}}
+
+[WMT XBRL · FY ending 2025-01-31 · accn 0000104169-26-000055]
+Walmart XBRL data, fiscal year ending 2025-01-31: {""period_end"": ""2025-01-31"", ""revenue"": 680985000000, ""net_income"": 19436000000, ""operating_income"": 29348000000, ""total_assets"": 260823000000, ""total_liabilities"": 163402000000, ""current_assets"": 79458000000, ""current_liabilities"": 96584000000, ""equity"": 91013000000, ""long_term_debt"": 33401000000, ""cash"": 9037000000, ""operating_cash_flow"": 36443000000, ""capex"": 23783000000, ""interest_expense"": 2249000000, ""pretax_income"": 26309000000, ""source_accession"": ""0000104169-26-000055"", ""derived"": [""total_liabilities""], ""ratios"": {""current_ratio"": 0.82, ""debt_to_equity"": 0.37, ""liabilities_to_assets"": 0.626, ""interest_coverage"": 13.0, ""interest_coverage_basis"": ""operating income / interest expense"", ""net_margin"": 0.029, ""free_cash_flow"": 12660000000, ""revenue_growth"": 0.051}}",S,
+16,GE v1,"3. Financial and legacy exposures. GE cites credit, funding and liquidity risks, currency, interest-rate and commodity volatility, and risks from its run-off insurance and banking operations","[GE 10-K 2026 · Item 1A · #44]
+interest rates and commodity prices. We also face financial risks associated with our run-off insurance and banking operations. Credit risk is the risk of financial loss arising from a customer or counterparty failure to meet its contractual obligations. Liquidity risk refers to the potential inability to meet contractual or contingent financial obligations (whether on- or off-balance sheet) as they arise, and could potentially impact our financial condition, cash flow or overall safety and soundness. 
+Customers and counterparties - Global economic, industry-specific or other developments that weaken the financial condition, soundness or continuity of significant customers, governments, government programs or other parties we deal with can adversely affect our business, results of operations and cash flows. Our business and operating results have been, and will continue to be, affected by worldwide economic conditions, including conditions in the aerospace and defense sector. Activity in our sector is also particularly influenced by the actions of a small group of large original equipment manufacturers, as well as large airlines in various geographies. We have significant business",P,Funding risk and currency volatility are not explicitly supported by the provided excerpt. All remaining risk categories are supported
+17,WMT v2,"Further margin erosion. Operating income was 4.2% of net sales, down from 4.4%","[WMT 10-K 2026 · Item 7 · #22]
+4.7 
+%
+5.1 
+%
+6.0 
+%
+Gross profit(2)
+171,018 
+162,785 
+152,495 
+Operating expenses(2)
+147,943 
+139,884 
+130,971 
+Operating income
+29,825 
+29,348 
+27,012 
+Other (gains) and losses
+(2,075)
+794 
+3,027 Consolidated net income
+$
+22,270 
+$
+20,157 
+$
+16,270 
+Percentage of net sales
+Gross profit
+24.2 
+%
+24.1 
+%
+23.7 
+%
+Operating expenses
+20.9 
+%
+20.7 
+%
+20.4 
+%
+Operating income
+4.2 
+%
+4.4 
+%
+4.2 
+%
+Retail unit counts at period end
+10,955 
+10,771 
+10,616 
+Retail square feet at period end
+1,057 
+1,053 
+1,053 
+(1)Membership and other income includes membership fees and other items such as rental and tenant income, recycling income, gift card breakage income, as well as other income from corporate campus facilities.
+(2)Gross profit is defined as net sales less cost of sales. Operating expenses refers to operating, selling, general and administrative expenses.
+Our total revenues increased $32.2 billion or 4.7% and $32.9 billion or 5.1% for fiscal 2026 and 2025, respectively, when compared to the previous fiscal year. These increases in revenues were primarily due to increases in net sales, which increased $31.9 billion or 4.7% and $31.9 billion or 5.0% for fiscal 2026 and 2025, respectively,",S,
+18,PFE v1,Debt falls and the current ratio improves above 1.16,"[PFE XBRL · FY ending 2025-12-31 · accn 0000078003-26-000026]
+Pfizer XBRL data, fiscal year ending 2025-12-31: {""period_end"": ""2025-12-31"", ""revenue"": 62579000000, ""net_income"": 7771000000, ""operating_income"": null, ""total_assets"": 208160000000, ""total_liabilities"": 121385000000, ""current_assets"": 42898000000, ""current_liabilities"": 36984000000, ""equity"": 86476000000, ""long_term_debt"": 61641000000, ""cash"": 1142000000, ""operating_cash_flow"": 11704000000, ""capex"": 2629000000, ""interest_expense"": 2671000000, ""pretax_income"": 7520000000, ""source_accession"": ""0000078003-26-000026"", ""derived"": [], ""ratios"": {""current_ratio"": 1.16, ""debt_to_equity"": 0.71, ""liabilities_to_assets"": 0.583, ""interest_coverage"": 3.8, ""interest_coverage_basis"": ""(pre-tax income + interest expense) / interest expense"", ""net_margin"": 0.124, ""free_cash_flow"": 9075000000, ""revenue_growth"": -0.016}}",S,
+19,GE v1,"Debt to equity rose to 1.096 from 0.996, and liabilities are 85.5% of assets","[GE XBRL · FY ending 2025-12-31 · accn 0000040545-26-000008]
+GE Aerospace XBRL data, fiscal year ending 2025-12-31: {""period_end"": ""2025-12-31"", ""revenue"": 45855000000, ""net_income"": 8704000000, ""operating_income"": null, ""total_assets"": 130169000000, ""total_liabilities"": 111271000000, ""current_assets"": 40596000000, ""current_liabilities"": 38980000000, ""equity"": 18677000000, ""long_term_debt"": 20469000000, ""cash"": 12392000000, ""operating_cash_flow"": 8537000000, ""capex"": 1273000000, ""interest_expense"": null, ""pretax_income"": 10000000000, ""source_accession"": ""0000040545-26-000008"", ""derived"": [], ""ratios"": {""current_ratio"": 1.04, ""debt_to_equity"": 1.1, ""liabilities_to_assets"": 0.855, ""interest_coverage"": null, ""interest_coverage_basis"": null, ""net_margin"": 0.19, ""free_cash_flow"": 7264000000, ""revenue_growth"": 0.185}}",P,"Current debt-to-equity and liabilities-to-assets ratios are supported, but the prior-year debt-to-equity ratio of 0.996 and the increase cannot be verified."
+20,WMT v1,"Overall risk: Low. Walmart has strong interest coverage, moderate leverage and growing free cash flow. The weak spots are a current ratio below 1.0 and exposure to tariffs","[WMT XBRL · FY ending 2026-01-31 · accn 0000104169-26-000055]
+Walmart XBRL data, fiscal year ending 2026-01-31: {""period_end"": ""2026-01-31"", ""revenue"": 713163000000, ""net_income"": 21893000000, ""operating_income"": 29825000000, ""total_assets"": 284668000000, ""total_liabilities"": 178781000000, ""current_assets"": 84874000000, ""current_liabilities"": 107469000000, ""equity"": 99617000000, ""long_term_debt"": 34624000000, ""cash"": 10727000000, ""operating_cash_flow"": 41565000000, ""capex"": 26642000000, ""interest_expense"": 2318000000, ""pretax_income"": 29469000000, ""source_accession"": ""0000104169-26-000055"", ""derived"": [""total_liabilities""], ""ratios"": {""current_ratio"": 0.79, ""debt_to_equity"": 0.35, ""liabilities_to_assets"": 0.628, ""interest_coverage"": 12.9, ""interest_coverage_basis"": ""operating income / interest expense"", ""net_margin"": 0.031, ""free_cash_flow"": 14923000000, ""revenue_growth"": 0.047}}",P,"Growing free cash flow cannot be verified without prior-year data, and tariff exposure is not mentioned in the provided source. The remaining financial metrics are supported."
+21,GE v2,Free cash flow staying near the FY2025 level of $7.3 billion while debt to equity falls,"[GE XBRL · FY ending 2025-12-31 · accn 0000040545-26-000008]
+GE Aerospace XBRL data, fiscal year ending 2025-12-31: {""period_end"": ""2025-12-31"", ""revenue"": 45855000000, ""net_income"": 8704000000, ""operating_income"": null, ""total_assets"": 130169000000, ""total_liabilities"": 111271000000, ""current_assets"": 40596000000, ""current_liabilities"": 38980000000, ""equity"": 18677000000, ""long_term_debt"": 20469000000, ""cash"": 12392000000, ""operating_cash_flow"": 8537000000, ""capex"": 1273000000, ""interest_expense"": null, ""pretax_income"": 10000000000, ""source_accession"": ""0000040545-26-000008"", ""derived"": [], ""ratios"": {""current_ratio"": 1.04, ""debt_to_equity"": 1.1, ""liabilities_to_assets"": 0.855, ""interest_coverage"": null, ""interest_coverage_basis"": null, ""net_margin"": 0.19, ""free_cash_flow"": 7264000000, ""revenue_growth"": 0.185}}",S,
+22,JPM v1,"On 2026-06-25, it filed another Item 5.02 8-K","[JPM 8-K 2026-06-25 · accn 0000019617-26-000241]
+{""source"": ""JPM 8-K 2026-06-25 \u00b7 accn 0000019617-26-000241"", ""date"": ""2026-06-25"", ""form"": ""8-K"", ""items"": [""5.02 Director or executive officer change""], ""red_flag"": false}",P,"The filing date, form type, and Item 5.02 are supported, but the word ""another"" cannot be verified without evidence of a previous filing."
+23,WMT v2,"Gross profit and operating margins stabilizing, with eCommerce contributing to comparable sales. Walmart U.S. eCommerce added about 4.3% to comparable sales in fiscal 2026","[WMT 10-K 2026 · Item 7 · #29]
+Comparable sales in fiscal 2026 were driven by growth in average ticket and transactions, and also reflected growth in unit volumes and strength in all merchandise categories. Comparable sales in fiscal 2025 were driven by growth in transactions and unit volumes, with strong sales in grocery and health and wellness. Walmart U.S. eCommerce sales positively contributed approximately 4.3% and 2.9% to comparable sales for fiscal 2026 and 2025, respectively. This growth reflects continued strength in customer and Walmart+ member engagement with omnichannel offerings, and was primarily driven by store-fulfilled pickup and delivery.
+Membership and other income increased slightly for fiscal 2026 and increased $0.6 billion for fiscal 2025. In both years, the increases were primarily driven by double-digit growth in membership fee revenue from Walmart+. For fiscal 2026, the increase was partially offset by decreases in certain other income items, including a reduction in recycling income. Fiscal 2025 also benefited from higher recycling income compared to the previous fiscal year.
+Gross profit rate increased 22 and 47 basis points for fiscal 2026 and 2025, respectively, when compared to the",S,
+24,GE v1,"The current ratio fell to 1.041, so there is little liquidity cushion if those customers weaken","[GE XBRL · FY ending 2025-12-31 · accn 0000040545-26-000008]
+GE Aerospace XBRL data, fiscal year ending 2025-12-31: {""period_end"": ""2025-12-31"", ""revenue"": 45855000000, ""net_income"": 8704000000, ""operating_income"": null, ""total_assets"": 130169000000, ""total_liabilities"": 111271000000, ""current_assets"": 40596000000, ""current_liabilities"": 38980000000, ""equity"": 18677000000, ""long_term_debt"": 20469000000, ""cash"": 12392000000, ""operating_cash_flow"": 8537000000, ""capex"": 1273000000, ""interest_expense"": null, ""pretax_income"": 10000000000, ""source_accession"": ""0000040545-26-000008"", ""derived"": [], ""ratios"": {""current_ratio"": 1.04, ""debt_to_equity"": 1.1, ""liabilities_to_assets"": 0.855, ""interest_coverage"": null, ""interest_coverage_basis"": null, ""net_margin"": 0.19, ""free_cash_flow"": 7264000000, ""revenue_growth"": 0.185}}",P,"The current ratio of 1.041 is supported, but the historical decline cannot be verified without prior-year data."
+25,JPM v1,"On 2026-10-13 and 2026-07-14, it filed earnings releases (Item 2.02) with Regulation FD disclosures (Item 7.01)","[JPM 8-K 2026-10-13 · accn 0001628280-26-065582]
+{""source"": ""JPM 8-K 2026-10-13 \u00b7 accn 0001628280-26-065582"", ""date"": ""2026-10-13"", ""form"": ""8-K"", ""items"": [""2.02 Results of operations (earnings release)""], ""red_flag"": false}
+
+[JPM 8-K 2026-07-14 · accn 0001628280-26-048078]
+{""source"": ""JPM 8-K 2026-07-14 \u00b7 accn 0001628280-26-048078"", ""date"": ""2026-07-14"", ""form"": ""8-K"", ""items"": [""2.02 Results of operations (earnings release)""], ""red_flag"": false}",P,"Both filing dates and Item 2.02 earnings releases are supported, but neither source lists Item 7.01 Regulation FD disclosures."
+26,JPM v2,The filing also says the deposit funds-transfer-pricing benefit fell by more than the rates paid to depositors,"[JPM 10-K 2026 · Item 7 · #54]
+funds transfer pricing process considers the interest rate and liquidity risk characteristics of assets and liabilities and off-balance sheet products. Periodically, the methodology and assumptions utilized in the FTP process are adjusted to reflect economic conditions and other factors, which may impact the allocation of net interest income to the segments. Effective in the fourth quarter of 2024, the Firm updated its FTP with respect to consumer deposits, which resulted in an increase in the funding benefit reflected within CCB’s net interest income that is fully offset in Corporate, with no effect on the Firm’s net interest income.
+As a result of lower average interest rates in the current year, the cost of funding for assets and the funding benefit earned for liabilities generally decreased compared with the prior year. During the period ended December 31, 2025, this resulted in a lower cost of funds for loans and Markets activities. In addition, the FTP benefit for deposits generally decreased more than the decrease in rates paid to deposit holders during the year, resulting in an overall deposit margin compression.
+Foreign exchange risk
+Foreign exchange risk is transferred",S,
+27,PFE v1,2026-08-04: an 8-K with an earnings release (Item 2.02),"[PFE 8-K 2026-08-04 · accn 0000078003-26-000094]
+{""source"": ""PFE 8-K 2026-08-04 \u00b7 accn 0000078003-26-000094"", ""date"": ""2026-08-04"", ""form"": ""8-K"", ""items"": [""2.02 Results of operations (earnings release)""], ""red_flag"": false}",S,
+28,AAPL v2,"Adverse antitrust or DMA outcomes that force further changes to App Store economics, or loss of Google search licensing revenue","[AAPL 10-K 2026 · Item 1A · #69]
+“smartphones” generally in violation of U.S. antitrust laws. In addition, the Company is the subject of investigations in Europe and other jurisdictions relating to App Store terms and conditions. If such investigations or litigation are resolved against the Company, the Company can be exposed to significant fines and other penalties and may be required to make further changes to its business practices.
+Apple Inc. | 2026 Form 10-K | 16
+Further, the Company has commercial relationships with other companies in the technology industry that are or may become subject to investigations and litigation that, if resolved against those other companies, could materially adversely affect the Company’s commercial relationships with those business partners. For example, the Company earns revenue from licensing arrangements with Google LLC (“Google”) and other companies to offer their search services on the Company’s platforms and applications, and certain of these arrangements are currently subject to government investigations and legal proceedings. On August 5, 2024, Google was found to have violated U.S. antitrust laws. In connection with this finding, on September 2, 2025, the U.S. District",P,"Antitrust and Google licensing risks are supported, but the DMA and specific changes to App Store economics are not explicitly established in the provided excerpt."
+29,JPM v2,The SLR was 5.8% against a 5.0% requirement,"[JPM 10-K 2026 · Item 7 · #156]
+of certain assets associated with First Republic to which the Standardized approach has been applied as permitted by the transition provisions in the U.S. capital rules.
+Three months ended
+(in millions, except ratios)
+December 31, 2025
+December 31, 2024
+Capital ratio requirements(c)
+Leverage-based capital metrics:(a)
+Adjusted average assets(b)
+$
+4,472,394 
+$
+4,070,499 
+Tier 1 leverage ratio
+6.9 
+%
+7.2 
+%
+4.0 
+%
+Total leverage exposure
+$
+5,302,001 
+$
+4,837,568 
+SLR
+5.8 
+%
+6.1 
+%
+5.0 
+%
+(a)As of January 1, 2025, the benefit from the CECL capital transition provision had been fully phased out. The capital metrics for the year ended December 31, 2024 reflected the CECL capital transition provisions. Refer to Note 27 for additional information.
+(b)Adjusted average assets, for purposes of calculating the leverage ratios, includes quarterly average assets adjusted for on-balance sheet assets that are subject to deduction from Tier 1 capital, predominantly goodwill (inclusive of estimated equity method goodwill) and other intangible assets.
+(c)Represents minimum requirements and regulatory buffers applicable to the Firm. Refer to Note 27 for additional information.
+94
+JPMorgan Chase &",S,
+30,GE v1,2026-09-22: filed an 8-K reporting a director or executive officer change (Item 5.02) and other events (Item 8.01),"[GE 8-K 2026-09-22 · accn 0000040545-26-000059]
+{""source"": ""GE 8-K 2026-09-22 \u00b7 accn 0000040545-26-000059"", ""date"": ""2026-09-22"", ""form"": ""8-K"", ""items"": [""5.02 Director or executive officer change"", ""8.01 Other events""], ""red_flag"": false}",S,
+31,AAPL v1,"Tariffs and export or import controls can raise costs, limit component availability and hurt gross margin","[AAPL 10-K 2026 · Item 1A · #5]
+raw materials that go into them; require the Company to change suppliers or restructure business relationships and operations; require the Company to refrain from or cease offering, distributing or incorporating affected products, services, third-party applications or technologies, including artificial intelligence technologies; and cause the Company to increase the prices of its products and services. Changing the Company’s business and supply chain in response to new or changed restrictions on international trade can be expensive, time-consuming and disruptive. Trade and international disputes can also adversely impact the overall macroeconomic environment, resulting in reduced consumer spending and negative consumer sentiment for the Company’s products and services. Such restrictions can be announced with little or no advance notice, creating uncertainty, and the Company may not be able to effectively mitigate any or all adverse impacts from such measures.
+Beginning in the second quarter of 2025, new tariffs were announced on imports to the U.S., including additional tariffs on imports from China mainland, India, Japan, South Korea, Taiwan, Vietnam and the European Union",P,"Trade restrictions, increased costs, and supply chain disruptions are supported, but limited component availability and negative gross margin impacts are not explicitly established."
+32,AAPL v1,"A significant majority of manufacturing is done by outsourcing partners in China mainland, India, Japan, South Korea, Taiwan and Vietnam. Some critical components come from single or limited sources","[AAPL 10-K 2026 · Item 1A · #3]
+tensions, conflict, terrorism, natural disasters, public health issues, industrial accidents and other business interruptions.
+Political events, trade and other international disputes, geopolitical tensions, conflict, terrorism, natural disasters, public health issues, industrial accidents and other business interruptions can have a material adverse effect on the Company and its customers, employees, developers, suppliers, contract manufacturers, logistics providers, distributors, cellular network carriers and other channel partners.
+The Company has a large, global business with sales outside the U.S. representing a majority of the Company’s total net sales, and the Company believes that it generally benefits from growth in international trade. A significant majority of the Company’s manufacturing is performed in whole or in part by outsourcing partners located primarily in China mainland, India, Japan, South Korea, Taiwan and Vietnam, in addition to sourcing from partners and facilities located in the U.S. Global supply chains can be highly concentrated, and an escalation of geopolitical tensions, conflict or instability, particularly in regions where the Company relies on single",P,"Manufacturing outsourcing and all six locations are supported, but the excerpt is truncated before confirming that critical components come from single or limited sources."
+33,AAPL v1,"Greater China net sales were $82.4 billion, up 28%, so this region matters for both demand and production","[AAPL 10-K 2026 · Item 7 · #4]
+including impacting the Company’s supply chain, the availability of rare earths and other raw materials and components, pricing and gross margin. The ultimate impact remains uncertain and will depend on several factors, including whether additional or incremental U.S. tariffs or other measures are announced or imposed, to what extent other countries implement tariffs or other retaliatory measures in response, and the overall magnitude and duration of these measures. Trade and other international disputes can have an adverse impact on the overall macroeconomic environment and result in shifts and reductions in consumer spending and negative consumer sentiment for the Company’s products and services, all of which can further adversely affect the Company’s business, results of operations and financial condition.
+Segment Operating Performance
+The following table shows net sales by reportable segment for 2026, 2025 and 2024 (dollars in millions):
+2026
+Change
+2025
+Change
+2024
+Americas
+$
+198,083 
+11 
+%
+$
+178,353 
+7 
+%
+$
+167,045 
+Europe
+127,604 
+15 
+%
+111,032 
+10 
+%
+101,328 
+Greater China
+82,378 
+28 
+%
+64,377 
+(4)
+%
+66,952 
+Japan
+30,908 
+8 
+%
+28,703 
+15 
+%
+25,052 
+Rest of Asia",P,"Greater China net sales of $82.4 billion and 28% growth are supported, but the region's importance to production is not established in the provided excerpt."
+34,WMT v1,Tariff costs that cannot be passed through and squeeze the 3.1% net margin,"[WMT XBRL · FY ending 2026-01-31 · accn 0000104169-26-000055]
+Walmart XBRL data, fiscal year ending 2026-01-31: {""period_end"": ""2026-01-31"", ""revenue"": 713163000000, ""net_income"": 21893000000, ""operating_income"": 29825000000, ""total_assets"": 284668000000, ""total_liabilities"": 178781000000, ""current_assets"": 84874000000, ""current_liabilities"": 107469000000, ""equity"": 99617000000, ""long_term_debt"": 34624000000, ""cash"": 10727000000, ""operating_cash_flow"": 41565000000, ""capex"": 26642000000, ""interest_expense"": 2318000000, ""pretax_income"": 29469000000, ""source_accession"": ""0000104169-26-000055"", ""derived"": [""total_liabilities""], ""ratios"": {""current_ratio"": 0.79, ""debt_to_equity"": 0.35, ""liabilities_to_assets"": 0.628, ""interest_coverage"": 12.9, ""interest_coverage_basis"": ""operating income / interest expense"", ""net_margin"": 0.031, ""free_cash_flow"": 14923000000, ""revenue_growth"": 0.047}}",S,
+35,AAPL v1,"Overall risk: Low. Profitability and cash generation are very strong and leverage is falling. The main exposures are tariffs and trade, and antitrust and regulatory pressure on App Store and Google search revenue","[AAPL XBRL · FY ending 2026-09-26 · accn 0000320193-26-000026]
+Apple XBRL data, fiscal year ending 2026-09-26: {""period_end"": ""2026-09-26"", ""revenue"": 478834000000, ""net_income"": 132175000000, ""operating_income"": 158063000000, ""total_assets"": 404548000000, ""total_liabilities"": 292455000000, ""current_assets"": 173857000000, ""current_liabilities"": 169915000000, ""equity"": 112093000000, ""long_term_debt"": 68208000000, ""cash"": 36305000000, ""operating_cash_flow"": 145097000000, ""capex"": 9041000000, ""interest_expense"": null, ""pretax_income"": 159237000000, ""source_accession"": ""0000320193-26-000026"", ""derived"": [], ""ratios"": {""current_ratio"": 1.02, ""debt_to_equity"": 0.61, ""liabilities_to_assets"": 0.723, ""interest_coverage"": null, ""interest_coverage_basis"": null, ""net_margin"": 0.276, ""free_cash_flow"": 136056000000, ""revenue_growth"": 0.151}}",P,"Strong profitability and cash generation are supported, but falling leverage requires prior-year data, and tariff, antitrust, App Store, and Google search revenue risks are not established in the provided XBRL source."
+36,GE v1,"FY2025 revenue was $45.855 billion, up from $38.702 billion in FY2024","[GE XBRL · FY ending 2025-12-31 · accn 0000040545-26-000008]
+GE Aerospace XBRL data, fiscal year ending 2025-12-31: {""period_end"": ""2025-12-31"", ""revenue"": 45855000000, ""net_income"": 8704000000, ""operating_income"": null, ""total_assets"": 130169000000, ""total_liabilities"": 111271000000, ""current_assets"": 40596000000, ""current_liabilities"": 38980000000, ""equity"": 18677000000, ""long_term_debt"": 20469000000, ""cash"": 12392000000, ""operating_cash_flow"": 8537000000, ""capex"": 1273000000, ""interest_expense"": null, ""pretax_income"": 10000000000, ""source_accession"": ""0000040545-26-000008"", ""derived"": [], ""ratios"": {""current_ratio"": 1.04, ""debt_to_equity"": 1.1, ""liabilities_to_assets"": 0.855, ""interest_coverage"": null, ""interest_coverage_basis"": null, ""net_margin"": 0.19, ""free_cash_flow"": 7264000000, ""revenue_growth"": 0.185}}",P,"FY2025 revenue and positive revenue growth are supported, but the exact FY2024 revenue of $38.702 billion cannot be verified from the rounded growth rate alone."
+37,GE v1,2026-09-08: filed an 8-K with a Regulation FD disclosure (Item 7.01) and other events (Item 8.01),"[GE 8-K 2026-09-08 · accn 0000950142-26-002501]
+{""source"": ""GE 8-K 2026-09-08 \u00b7 accn 0000950142-26-002501"", ""date"": ""2026-09-08"", ""form"": ""8-K"", ""items"": [""7.01 Regulation FD disclosure"", ""8.01 Other events""], ""red_flag"": false}",S,
+38,JPM v2,Management cited estimated losses from borrower fraud in certain secured lending facilities in wholesale,"[JPM 10-K 2026 · Item 7 · #24]
+and Reconciliation of the Firm’s Use of Non-GAAP Financial Measures on pages 59–61 for an additional discussion of net yield excluding Markets.
+52
+JPMorgan Chase & Co./2025 Form 10-K
+Provision for credit losses
+Year ended December 31,
+(in millions)
+2025
+2024
+2023
+Consumer, excluding credit card
+$
+693 
+$
+631 
+$
+935 
+Credit card
+10,829 
+9,292 
+6,048 
+Total consumer
+11,522 
+9,923 
+6,983 
+Wholesale
+2,718 
+731 
+2,299 
+Investment securities
+(28)
+24 
+38 
+Total provision for credit losses
+$
+14,212 
+$
+10,678 
+$
+9,320 
+2025 compared with 2024 
+The provision for credit losses was $14.2 billion. Net charge-offs were $9.8 billion and the net addition to the allowance for credit losses was $4.4 billion. 
+The provision for credit losses included:
+•$11.5 billion in consumer, consisting of net charge-offs of $8.3 billion, predominantly driven by Card Services, reflecting loan growth, and a net addition to the allowance for credit losses of $3.3 billion which was driven by $2.2 billion related to the Apple Card transaction, loan growth in Card Services and the impact of changes in the Firm's weighted-average macroeconomic outlook, partially offset by reduced borrower uncertainty, and
+•$2.7 billion",U,
+39,PFE v1,"Pricing pressure comes from the IRA, Most-Favored-Nation (MFN) initiatives and payor cost controls","[PFE 10-K 2026 · Item 1A · #30]
+have a material impact on the pricing and demand for our products. In addition to the expansion of price controls in the U.S. in the IRA, or through a CMMI demonstration program affecting Medicare or Medicaid, the adoption of more restrictive coverage policies and price controls in new and existing jurisdictions, or the failure to obtain or maintain coverage and pricing could also adversely impact revenue. We expect pricing pressures and other cost containment measures for drugs and vaccines will continue.
+In the U.S., pharmaceutical product pricing is subject to government and public scrutiny and calls for reform, and, as a result, many of our products are subject to increasing pricing pressures. We expect to see continued focus by the U.S. government on regulating pricing and access to medicine. For example, in May and July 2025, the Trump Administration issued the MFN Initiatives and, in September 2025, we announced an agreement with the Trump Administration in which we voluntarily agreed to implement measures designed to make certain drug prices for U.S. patients more comparable to those in other developed countries (the MFN Agreement). We are also participating in the",P,"IRA and MFN pricing pressures are explicitly supported, but cost containment measures are not explicitly attributed to payors."
+40,AAPL v1,"They matter now because new tariffs began in the second quarter of 2025. The Supreme Court struck down certain IEEPA tariffs on February 20, 2026, but Section 301 tariffs have since been imposed and Section 232 semiconductor measures are possible","[AAPL 10-K 2026 · Item 7 · #3]
+affecting the Company’s products. Separately, on February 20, 2026, the Supreme Court issued a ruling striking down certain tariffs previously imposed under the International Emergency Economic Powers Act of 1977. The Company has applied for a refund of tariffs paid, following the processes established by U.S. Customs and Border Protection, and has recognized any refunds received as a reduction of products cost of sales. Various modifications to U.S. tariffs have been announced, including the recent imposition of tariffs under Section 301 of the Trade Act of 1974, and further changes could be made in the future, which may include additional measures under the Section 232 semiconductor sector investigation, additional sector-based tariffs, further actions under Section 301, or other measures. Tariffs and other measures that are applied to the Company’s products or their components can have a material adverse impact on the Company’s business, results of operations and financial condition, including impacting the Company’s supply chain, the availability of rare earths and other raw materials and components, pricing and gross margin. The ultimate impact remains uncertain and will",P,"The Supreme Court ruling, its date, Section 301 tariffs, and potential Section 232 measures are supported, but the Q2 2025 tariff start date is not established in the provided excerpt."
+41,JPM v2,"Dec 7, 2026 and Nov 17, 2026: director or executive officer change (Item 5.02)","[JPM 8-K 2026-12-07 · accn 0000019617-26-000424]
+{""source"": ""JPM 8-K 2026-12-07 \u00b7 accn 0000019617-26-000424"", ""date"": ""2026-12-07"", ""form"": ""8-K"", ""items"": [""5.02 Director or executive officer change""], ""red_flag"": false}
+
+[JPM 8-K 2026-11-17 · accn 0000019617-26-000407]
+{""source"": ""JPM 8-K 2026-11-17 \u00b7 accn 0000019617-26-000407"", ""date"": ""2026-11-17"", ""form"": ""8-K"", ""items"": [""5.02 Director or executive officer change""], ""red_flag"": false}",S,
+42,WMT v2,The main pressures named in the filing are competition and the eCommerce shift,"[WMT 10-K 2026 · Item 1A · #8]
+spending patterns or otherwise optimize and operate our distribution and fulfillment centers could result in excess or insufficient inventory, service interruptions and increased costs, any of which could significantly harm our business. As we continue to add new fulfillment centers, our fulfillment and technology networks become increasingly complex and operating them in a way that effectively meets consumer demands continues to be challenging. There can be no assurance that we will be able to operate our networks effectively.
+We face strong competition from other retailers, wholesale club operators, omnichannel retailers and other businesses which could materially adversely affect our financial performance.
+Each of our segments competes for customers, employees, digital prominence, products and services and in other important aspects of its business with many other local, regional, national and global physical, eCommerce and omnichannel retailers, social commerce platforms, wholesale club operators and retail intermediaries, and emerging agentic shopping tools and platforms, as well as companies that offer services in digital advertising, data analytics/insights, fulfillment and",S,
+43,AAPL v1,Continued deleveraging and free cash flow above $100 billion,"[AAPL XBRL · FY ending 2026-09-26 · accn 0000320193-26-000026]
+Apple XBRL data, fiscal year ending 2026-09-26: {""period_end"": ""2026-09-26"", ""revenue"": 478834000000, ""net_income"": 132175000000, ""operating_income"": 158063000000, ""total_assets"": 404548000000, ""total_liabilities"": 292455000000, ""current_assets"": 173857000000, ""current_liabilities"": 169915000000, ""equity"": 112093000000, ""long_term_debt"": 68208000000, ""cash"": 36305000000, ""operating_cash_flow"": 145097000000, ""capex"": 9041000000, ""interest_expense"": null, ""pretax_income"": 159237000000, ""source_accession"": ""0000320193-26-000026"", ""derived"": [], ""ratios"": {""current_ratio"": 1.02, ""debt_to_equity"": 0.61, ""liabilities_to_assets"": 0.723, ""interest_coverage"": null, ""interest_coverage_basis"": null, ""net_margin"": 0.276, ""free_cash_flow"": 136056000000, ""revenue_growth"": 0.151}}",P,"Free cash flow above $100 billion is supported, but continued deleveraging cannot be verified without prior-year debt or leverage data."
+44,GE v1,"Overall risk: Medium. Revenue growth and margins are strong, but liquidity is thin, with a current ratio near 1.0x. Leverage rose, and the tools returned no interest coverage or free cash flow figures","[GE XBRL · FY ending 2025-12-31 · accn 0000040545-26-000008]
+GE Aerospace XBRL data, fiscal year ending 2025-12-31: {""period_end"": ""2025-12-31"", ""revenue"": 45855000000, ""net_income"": 8704000000, ""operating_income"": null, ""total_assets"": 130169000000, ""total_liabilities"": 111271000000, ""current_assets"": 40596000000, ""current_liabilities"": 38980000000, ""equity"": 18677000000, ""long_term_debt"": 20469000000, ""cash"": 12392000000, ""operating_cash_flow"": 8537000000, ""capex"": 1273000000, ""interest_expense"": null, ""pretax_income"": 10000000000, ""source_accession"": ""0000040545-26-000008"", ""derived"": [], ""ratios"": {""current_ratio"": 1.04, ""debt_to_equity"": 1.1, ""liabilities_to_assets"": 0.855, ""interest_coverage"": null, ""interest_coverage_basis"": null, ""net_margin"": 0.19, ""free_cash_flow"": 7264000000, ""revenue_growth"": 0.185}}",P,"Revenue growth, margins, liquidity, and missing interest coverage are supported. Rising leverage cannot be verified without prior-year data, and the claim incorrectly states that free cash flow is unavailable when the source reports $7.264 billion."
+45,GE v2,Continued RPO growth beyond $190.6 billion with steady supply improvement,"[GE 10-K 2026 · Item 7 · #8]
+orders for products and product services (expected life of contract sales for product services) excluding any purchase order that provides the customer with the ability to cancel or terminate without incurring a substantive penalty. See Note 25 for further information.
+RPO
+December 31, 2025
+December 31, 2024
+December 31, 2023
+Equipment
+$
+27,534 
+$
+22,509 
+$
+16,247 
+Services
+163,029 
+149,127 
+137,756 
+Total RPO
+$
+190,564 
+$
+171,635 
+$
+154,003 
+As of December 31, 2025, RPO increased $18.9 billion, or 11%, from December 31, 2024, primarily at Commercial Engines & Services, as a result of contract modifications and engines contracted under long-term service agreements that have now been put into service and from equipment orders outpacing revenue recognized, and at Defense & Propulsion Technologies, driven by Defense & Systems equipment orders outpacing revenue recognized.
+SEGMENT OPERATIONS
+COMMERCIAL ENGINES & SERVICES. In 2025, demand for commercial air travel grew with departures up 3%. We are in frequent communication with our airline, airframe and MRO customers about the outlook for commercial air travel, new aircraft production, fleet retirements and after-market services,
+
+[GE 10-K 2026 · Item 7 · #3]
+calibrate future production rates. We are leveraging FLIGHT DECK and partnering with suppliers to improve material input while also proactively managing the impact of inflationary pressure by driving cost productivity and adjusting the pricing of our products and services. We expect the impact of supply chain constraints and inflation will continue, and we are continuing to take action to mitigate the impacts. However, through FLIGHT DECK and the engagement with our suppliers, aftermarket output and engine deliveries have continued to improve quarter over quarter.
+We support efforts to revitalize domestic manufacturing and invested $1 billion in U.S manufacturing and hired 5,000 U.S workers in 2025. At the same time, we support promoting free and fair trade that ensures the continued strength of the U.S aerospace industry. 
+Additionally, we are expanding capacity across our global maintenance, repair and overhaul (MRO) network to support aftermarket demand. We are investing $1 billion to increase our MRO capacity, including $500 million to increase LEAP MRO capacity by expanding several sites.
+As we operate in a highly dynamic tariff environment, we are focused on continuing to",S,
+46,PFE v2,Visible de-levering and lower debt to equity. Management says it expects to de-lever,"[PFE 10-K 2026 · Item 7 · #99]
+to buy, sell or hold securities and the ratings are subject to revision or withdrawal at any time by the rating organizations. Each rating should be evaluated independently of any other rating.
+Capital Allocation Framework––Our capital allocation framework is designed to enhance long-term shareholder value and is based on three core pillars: maintaining and, over the long term, growing our dividend, reinvesting in the business and the potential to make share repurchases after de-levering our balance sheet. Over time, we expect to continue to de-lever in a prudent manner in order to maintain a balanced capital allocation strategy. See the Overview of Our Performance, Operating Environment, Strategy and Outlook—Our Business and Strategy section within MD&A.
+Dividends—Our current and projected dividends provide a return to shareholders while maintaining sufficient capital to invest in growing our business. Our dividends are not restricted by debt covenants. While the dividend level remains a decision of Pfizer’s BOD and will continue to be evaluated in the context of future business performance, we currently believe that we can maintain and, over the long term, grow our dividend,",S,
+47,AAPL v2,"New or incremental tariffs, such as Section 232 semiconductor measures, or retaliation by other countries","[AAPL 10-K 2026 · Item 7 · #3]
+affecting the Company’s products. Separately, on February 20, 2026, the Supreme Court issued a ruling striking down certain tariffs previously imposed under the International Emergency Economic Powers Act of 1977. The Company has applied for a refund of tariffs paid, following the processes established by U.S. Customs and Border Protection, and has recognized any refunds received as a reduction of products cost of sales. Various modifications to U.S. tariffs have been announced, including the recent imposition of tariffs under Section 301 of the Trade Act of 1974, and further changes could be made in the future, which may include additional measures under the Section 232 semiconductor sector investigation, additional sector-based tariffs, further actions under Section 301, or other measures. Tariffs and other measures that are applied to the Company’s products or their components can have a material adverse impact on the Company’s business, results of operations and financial condition, including impacting the Company’s supply chain, the availability of rare earths and other raw materials and components, pricing and gross margin. The ultimate impact remains uncertain and will",S,
+48,GE v1,"FY2025 net income was $8.704 billion, up from $6.556 billion","[GE XBRL · FY ending 2025-12-31 · accn 0000040545-26-000008]
+GE Aerospace XBRL data, fiscal year ending 2025-12-31: {""period_end"": ""2025-12-31"", ""revenue"": 45855000000, ""net_income"": 8704000000, ""operating_income"": null, ""total_assets"": 130169000000, ""total_liabilities"": 111271000000, ""current_assets"": 40596000000, ""current_liabilities"": 38980000000, ""equity"": 18677000000, ""long_term_debt"": 20469000000, ""cash"": 12392000000, ""operating_cash_flow"": 8537000000, ""capex"": 1273000000, ""interest_expense"": null, ""pretax_income"": 10000000000, ""source_accession"": ""0000040545-26-000008"", ""derived"": [], ""ratios"": {""current_ratio"": 1.04, ""debt_to_equity"": 1.1, ""liabilities_to_assets"": 0.855, ""interest_coverage"": null, ""interest_coverage_basis"": null, ""net_margin"": 0.19, ""free_cash_flow"": 7264000000, ""revenue_growth"": 0.185}}",P,"FY2025 net income of $8.704 billion is supported, but the prior-year figure of $6.556 billion and the increase cannot be verified without historical net income data."
+49,WMT v2,Tariffs that turn out larger than expected. The filing says the impact could be material,"[WMT 10-K 2026 · Item 1A · #66]
+restrictions on the exportation and importation of goods and government regulations affecting trade between the U.S. and other countries where we source many of the products we sell can impact, and have impacted, our business and profit margins, including through increases in the costs at which we purchase merchandise and the prices at which we sell such merchandise to our customers, and the costs we incur in pursuing our strategic initiatives, including those set forth under the headings Strategic Risks and Operational Risks above in this Item 1A. If we are unable to successfully manage the various impacts that changes in these tax and trade policies have on our business, our results of operations and financial performance could be impacted. We experienced the impacts noted above during fiscal 2026 as a result of incremental import tariffs. We expect the dynamic tariff environment to continue, including in fiscal 2027, and cannot predict with certainty the future impact that this environment will have on our results of operations or financial performance, which could be material.
+We are subject to income taxes, other taxes and tax collection and reporting obligations in both the",S,
+50,WMT v2,"The current ratio is below 1 at 0.79, and capital spending is heavy","[WMT XBRL · FY ending 2026-01-31 · accn 0000104169-26-000055]
+Walmart XBRL data, fiscal year ending 2026-01-31: {""period_end"": ""2026-01-31"", ""revenue"": 713163000000, ""net_income"": 21893000000, ""operating_income"": 29825000000, ""total_assets"": 284668000000, ""total_liabilities"": 178781000000, ""current_assets"": 84874000000, ""current_liabilities"": 107469000000, ""equity"": 99617000000, ""long_term_debt"": 34624000000, ""cash"": 10727000000, ""operating_cash_flow"": 41565000000, ""capex"": 26642000000, ""interest_expense"": 2318000000, ""pretax_income"": 29469000000, ""source_accession"": ""0000104169-26-000055"", ""derived"": [""total_liabilities""], ""ratios"": {""current_ratio"": 0.79, ""debt_to_equity"": 0.35, ""liabilities_to_assets"": 0.628, ""interest_coverage"": 12.9, ""interest_coverage_basis"": ""operating income / interest expense"", ""net_margin"": 0.031, ""free_cash_flow"": 14923000000, ""revenue_growth"": 0.047}}",S,

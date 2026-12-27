@@ -1,0 +1,7 @@
+# Dark theme matched to the chart palette (dark chart surface #191919).
+[theme]
+base = "dark"
+primaryColor = "#338ced"
+backgroundColor = "#191919"
+secondaryBackgroundColor = "#232323"
+textColor = "#efefef"

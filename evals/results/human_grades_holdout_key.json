@@ -1,0 +1,205 @@
+{
+ "1": {
+  "judge": "supported",
+  "reason": "The source states gross margins decreased to 71.1% in fiscal 2026 from 75.0% in fiscal 2025, matching the claim's figures and direction.",
+  "memo": "NVDA v2",
+  "claim": "More gross margin erosion. Gross margin fell to 71.1% from 75.0%",
+  "cites": [
+   "NVDA 10-K 2026 \u00b7 Item 7 \u00b7 #23"
+  ],
+  "section": "What would change this view"
+ },
+ "2": {
+  "judge": "supported",
+  "reason": "The sources give interest coverage of 8.3 (operating income $13,762M / interest expense $1,654M \u2248 8.32) and debt to equity of 1.37 (long-term debt $43,941M / equity $32,169M \u2248 1.37), so both baseline figures match.",
+  "memo": "KO v2",
+  "claim": "Interest coverage falling from 8.3, or debt to equity rising from 1.37",
+  "cites": [
+   "KO XBRL \u00b7 FY ending 2025-12-31 \u00b7 accn 0001628280-26-010047"
+  ],
+  "section": "What would change this view"
+ },
+ "3": {
+  "judge": "supported",
+  "reason": "The source states that foreign currency exchange rate fluctuations, including hedging, decreased operating income by 12% in 2025 (and 11% in 2024), which matches the claim's reference to 2025 currency losses cutting operating income by 12%.",
+  "memo": "KO v2",
+  "claim": "Another year of currency losses like 2025, when currency cut operating income by 12%",
+  "cites": [
+   "KO 10-K 2026 \u00b7 Item 7 \u00b7 #108"
+  ],
+  "section": "What would change this view"
+ },
+ "4": {
+  "judge": "supported",
+  "reason": "The sources give long-term debt of $37,142M (FY2026) vs $35,315M (FY2025) and cash of $6,679M vs $5,695M, which round to the claimed $37.14B, $35.32B, $6.68B and $5.70B.",
+  "memo": "DIS v2",
+  "claim": "Balance sheet: Long-term debt was $37.14 billion against $35.32 billion a year earlier. Cash was $6.68 billion against $5.70 billion",
+  "cites": [
+   "DIS XBRL \u00b7 FY ending 2026-10-03 \u00b7 accn 0001744489-26-000066",
+   "DIS XBRL \u00b7 FY ending 2025-09-27 \u00b7 accn 0001744489-26-000066"
+  ],
+  "section": "Snapshot"
+ },
+ "5": {
+  "judge": "supported",
+  "reason": "The source states the ~$2.6 billion expected 2026 tariff impact and that without planned mitigating actions the impact could be around 20 percent higher; the risk framing is opinion.",
+  "memo": "CAT v2",
+  "claim": "Tariff costs exceed the roughly $2.6 billion expected for 2026, or planned mitigation falls short. Management says impact could be around 20 percent higher without mitigating actions",
+  "cites": [
+   "CAT 10-K 2026 \u00b7 Item 7 \u00b7 #8"
+  ],
+  "section": "What would change this view"
+ },
+ "6": {
+  "judge": "supported",
+  "reason": "The sources list debt_to_equity as 1.4 for FY2024 and 1.44 for FY2025, which matches the claim of a rise from 1.40 to 1.44, and long-term debt divided by equity reproduces both figures.",
+  "memo": "CAT v2",
+  "claim": "Leverage also rose: debt to equity went from 1.40 to 1.44",
+  "cites": [
+   "CAT XBRL \u00b7 FY ending 2024-12-31 \u00b7 accn 0000018230-26-000008",
+   "CAT XBRL \u00b7 FY ending 2025-12-31 \u00b7 accn 0000018230-26-000008"
+  ],
+  "section": "Caterpillar (CAT) risk memo"
+ },
+ "7": {
+  "judge": "supported",
+  "reason": "The source is an MSFT 8-K dated 2026-10-28 listing Item 8.01 Other events, which matches the claim's date and item.",
+  "memo": "MSFT v2",
+  "claim": "2026-10-28: Item 8.01, other events",
+  "cites": [
+   "MSFT 8-K 2026-10-28 \u00b7 accn 0001193125-26-436149"
+  ],
+  "section": "Recent SEC events (8-K, last 180 days)"
+ },
+ "8": {
+  "judge": "supported",
+  "reason": "The source's ratios block lists interest_coverage_basis as 'operating income / interest expense', and 155,237M / 3,051M \u2248 50.9 matches the stated interest_coverage figure.",
+  "memo": "MSFT v2",
+  "claim": "Interest coverage is operating income / interest expense",
+  "cites": [
+   "MSFT XBRL \u00b7 FY ending 2026-06-30 \u00b7 accn 0001193125-26-323660"
+  ],
+  "section": "Key ratios (FY2026 vs FY2025)"
+ },
+ "9": {
+  "judge": "supported",
+  "reason": "Source #11 says demand for parks and experiences is highly dependent on the general travel and tourism environment, and source #14 says hurricanes closed Walt Disney World parks and that COVID-19 closed theme parks and resorts.",
+  "memo": "DIS v2",
+  "claim": "3. Travel and tourism demand for parks and experiences. Park demand depends heavily on the general travel and tourism environment, and on events such as hurricanes and pandemics that can close operations",
+  "cites": [
+   "DIS 10-K 2026 \u00b7 Item 1A \u00b7 #11",
+   "DIS 10-K 2026 \u00b7 Item 1A \u00b7 #14"
+  ],
+  "section": "Top 3 risks"
+ },
+ "10": {
+  "judge": "supported",
+  "reason": "The 10-K excerpt says that as of the filing, \"we have not generated any revenue under the H200 licensing program\" and that it is unknown whether imports will be allowed into China. This matches the claim that no H200 revenue had been generated. The rest of the claim is framing about wanting clarity.",
+  "memo": "NVDA v2",
+  "claim": "Clarity on China access that produces real H200 revenue. None had been generated at the time of the filing",
+  "cites": [
+   "NVDA 10-K 2026 \u00b7 Item 7 \u00b7 #3"
+  ],
+  "section": "What would change this view"
+ },
+ "11": {
+  "judge": "partially_supported",
+  "reason": "The current ratio of 0.74, current liabilities of $34.91B and current assets of $25.86B all match the source (25,859/34,907 \u2248 0.74). The claim that the ratio 'falls further' and that liabilities 'outgrow' assets implies a prior-period comparison, but the sources give only one fiscal year and no prior-year data.",
+  "memo": "DIS v2",
+  "claim": "The current ratio of 0.74 falls further as current liabilities of $34.91 billion outgrow current assets of $25.86 billion",
+  "cites": [
+   "DIS XBRL \u00b7 FY ending 2026-10-03 \u00b7 accn 0001744489-26-000066"
+  ],
+  "section": "What would change this view"
+ },
+ "12": {
+  "judge": "supported",
+  "reason": "The source says management expects 2026 sales and revenues to grow around the top end of the 5 to 7 percent CAGR target, and it cites the strong backlog as supporting that expectation.",
+  "memo": "CAT v2",
+  "claim": "On the other side, management cites a strong backlog and expects 2026 sales growth around the top end of its 5 to 7 percent CAGR target",
+  "cites": [
+   "CAT 10-K 2026 \u00b7 Item 7 \u00b7 #7"
+  ],
+  "section": "Top 3 risks"
+ },
+ "13": {
+  "judge": "supported",
+  "reason": "The source states that in 2025 foreign currency exchange rate fluctuations, including hedging effects, unfavorably impacted consolidated operating income by 12%.",
+  "memo": "KO v2",
+  "claim": "The second is currency: foreign exchange cut operating income by 12% in 2025",
+  "cites": [
+   "KO 10-K 2026 \u00b7 Item 7 \u00b7 #64"
+  ],
+  "section": "Coca-Cola (KO) risk memo"
+ },
+ "14": {
+  "judge": "partially_supported",
+  "reason": "The excerpt supports the $6.0 billion not being refunded and the roughly $14 billion potential additional liability for 2010\u20132025, but it never names the Eleventh Circuit (it only refers to 'appeal'), and it says no refund of 'the applicable portion or all' of the $6.0 billion, not necessarily the whole amount.",
+  "memo": "KO v2",
+  "claim": "An Eleventh Circuit ruling that upholds the Tax Court. The company says it would then lose the $6.0 billion deposit and could face about $14 billion more for 2010\u20132025",
+  "cites": [
+   "KO 10-K 2026 \u00b7 Item 7 \u00b7 #85"
+  ],
+  "section": "What would change this view"
+ },
+ "15": {
+  "judge": "supported",
+  "reason": "The source states that foreign currency fluctuations, including hedging effects, decreased net operating revenues by 2% and operating income by 12% in 2025.",
+  "memo": "KO v2",
+  "claim": "Why now: Currency changes reduced 2025 net operating revenues by 2% and operating income by 12%",
+  "cites": [
+   "KO 10-K 2026 \u00b7 Item 7 \u00b7 #108"
+  ],
+  "section": "Top 3 risks"
+ },
+ "16": {
+  "judge": "supported",
+  "reason": "Operating cash flow of $19.27B and free cash flow of $10.572B (19.27B - 8.698B capex) match the XBRL data, and net income of $9.9B supports 'profitable'; the 'Overall risk: Low' rating is opinion.",
+  "memo": "DIS v2",
+  "claim": "Overall risk: Low. Disney is profitable and generates strong cash. Operating cash flow was $19.27 billion and free cash flow was $10.57 billion in FY2026",
+  "cites": [
+   "DIS XBRL \u00b7 FY ending 2026-10-03 \u00b7 accn 0001744489-26-000066"
+  ],
+  "section": "Disney (DIS) risk memo"
+ },
+ "17": {
+  "judge": "supported",
+  "reason": "The source says that on October 1, 2025 the Eighth Circuit reversed the Tax Court judgment in the 3M case and held the blocked-income regulation invalid. The Tax Court had treated that case as controlling in KO's litigation, so the reversal favoring KO's position follows, though the excerpt never says so in words.",
+  "memo": "KO v2",
+  "claim": "An Eighth Circuit ruling in the 3M case on October 1, 2025 reversed the Tax Court judgment in that case and supports KO's position",
+  "cites": [
+   "KO 10-K 2026 \u00b7 Item 7 \u00b7 #82"
+  ],
+  "section": "Top 3 risks"
+ },
+ "18": {
+  "judge": "supported",
+  "reason": "The source states that for fiscal 2026 one direct customer was 22% of total revenue and another was 14%; the rest of the claim is a hypothetical risk framing, not a factual assertion.",
+  "memo": "NVDA v2",
+  "claim": "Loss of, or a sharp order cut from, one of the two largest direct customers, which were 22% and 14% of FY2026 revenue",
+  "cites": [
+   "NVDA 10-K 2026 \u00b7 Item 7 \u00b7 #21"
+  ],
+  "section": "What would change this view"
+ },
+ "19": {
+  "judge": "supported",
+  "reason": "The sources state the 1.53 to 1 interest coverage ratio against a 1.15 minimum, and the 8.21 to 1 year-end leverage ratio against a 10 to 1 maximum; the 'moves toward' wording is hypothetical framing.",
+  "memo": "CAT v2",
+  "claim": "Cat Financial's covenant interest coverage (1.53 to 1) moves toward the 1.15 minimum, or its leverage (8.21 to 1) moves toward the 10 to 1 maximum",
+  "cites": [
+   "CAT 10-K 2026 \u00b7 Item 7 \u00b7 #45"
+  ],
+  "section": "What would change this view"
+ },
+ "20": {
+  "judge": "partially_supported",
+  "reason": "The company's belief that it is more likely than not to prevail on appeal is stated, but the source reports no appeal win; the appeal is pending after the Tax Court sustained the IRS adjustments.",
+  "memo": "KO v2",
+  "claim": "An appeal win for KO. The company believes it is more likely than not to prevail",
+  "cites": [
+   "KO 10-K 2026 \u00b7 Item 7 \u00b7 #85"
+  ],
+  "section": "What would change this view"
+ }
+}

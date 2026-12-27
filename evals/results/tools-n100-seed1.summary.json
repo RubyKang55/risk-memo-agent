@@ -1,0 +1,37 @@
+{
+  "questions": 100,
+  "no_output_excluded": 0,
+  "number_accuracy_%": 100.0,
+  "number_wrong_%": 0.0,
+  "number_no_answer_%": 0.0,
+  "trap_hallucination_%": 0.0,
+  "n_number": 94,
+  "n_trap": 6,
+  "avg_tokens_in": 2883,
+  "avg_tokens_out": 111,
+  "avg_seconds": 2.2,
+  "total_tokens_in": 288310,
+  "total_tokens_out": 11118,
+  "accuracy_by_industry_%": {
+    "Consumer": "100.0 (n=20)",
+    "Finance": "100.0 (n=9)",
+    "Healthcare": "100.0 (n=17)",
+    "Industrial": "100.0 (n=18)",
+    "Retail": "100.0 (n=19)",
+    "Tech": "100.0 (n=11)"
+  },
+  "accuracy_by_metric_%": {
+    "cash": "100.0 (n=12)",
+    "current_assets": "100.0 (n=5)",
+    "current_liabilities": "100.0 (n=7)",
+    "equity": "100.0 (n=9)",
+    "interest_expense": "100.0 (n=8)",
+    "long_term_debt": "100.0 (n=3)",
+    "net_income": "100.0 (n=12)",
+    "operating_cash_flow": "100.0 (n=7)",
+    "operating_income": "100.0 (n=10)",
+    "revenue": "100.0 (n=4)",
+    "total_assets": "100.0 (n=10)",
+    "total_liabilities": "100.0 (n=7)"
+  }
+}
